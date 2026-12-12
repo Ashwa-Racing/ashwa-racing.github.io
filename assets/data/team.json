@@ -4925,5 +4925,26 @@
       "github": null,
       "gmail": null
     }
+  },
+  {
+    "name": "Hoosi",
+    "roles": [
+      "Member / Part of team"
+    ],
+    "subsystem": [
+      "Electrical & Testing"
+    ],
+    "year": "2027",
+    "experience": "Responsible for stress busting, workshop security and lazing around.",
+    "social": {
+      "linkedin": null,
+      "github": null,
+      "gmail": "hoosi.ashwa@gmail.com"
+    },
+    "prototypes": {
+      "Combustion": "Member / Part of team",
+      "Electric": "Member / Part of team",
+      "Driverless": "Member / Part of team"
+    }
   }
 ]
