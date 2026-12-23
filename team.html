@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our Team | Ashwa Racing</title>
-  <meta name="description" content="Meet the students at RV College of Engineering who design, build and compete with Ashwa Racing.">
+  <title>Team &amp; Alumni | Ashwa Racing</title>
+  <meta name="description" content="Meet Ashwa Racing's current team and alumni network, and explore the student teams building Formula Student cars at RVCE.">
   <link rel="canonical" href="https://ashwaracing.org/team">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Ashwa Racing">
-  <meta property="og:title" content="Our Team | Ashwa Racing">
-  <meta property="og:description" content="Meet the students at RV College of Engineering who design, build and compete with Ashwa Racing.">
+  <meta property="og:title" content="Team &amp; Alumni | Ashwa Racing">
+  <meta property="og:description" content="Meet Ashwa Racing's current team and alumni network, and explore the student teams building Formula Student cars at RVCE.">
   <meta property="og:url" content="https://ashwaracing.org/team">
   <meta property="og:image" content="https://assets.ashwaracing.org/images/favicon/header.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Our Team | Ashwa Racing">
-  <meta name="twitter:description" content="Meet the students at RV College of Engineering who design, build and compete with Ashwa Racing.">
+  <meta name="twitter:title" content="Team &amp; Alumni | Ashwa Racing">
+  <meta name="twitter:description" content="Meet Ashwa Racing's current team and alumni network, and explore the student teams building Formula Student cars at RVCE.">
   <meta name="twitter:image" content="https://assets.ashwaracing.org/images/favicon/header.png">
   <link rel="icon" href="https://assets.ashwaracing.org/images/favicon/favicon.ico">
   <link rel="icon" type="image/svg+xml" href="https://assets.ashwaracing.org/images/favicon/favicon.svg">
@@ -31,6 +31,7 @@
   <link rel="stylesheet" href="assets/css/components/header.css?v=10">
   <link rel="stylesheet" href="assets/css/components/footer.css?v=52">
   <link rel="stylesheet" href="assets/css/pages/team.css">
+  <link rel="stylesheet" href="assets/css/pages/alumni.css?v=3">
 </head>
 <body class="team-page">
   <div id="main-header"></div>
@@ -93,12 +94,50 @@
       </header>
       <div id="member-profiles-grid" class="member-grid" aria-live="polite"></div>
     </section>
+
+    <section class="team-subsystems-cta" aria-labelledby="team-subsystems-title">
+      <div class="container">
+        <p class="label">One team, many disciplines</p>
+        <h2 id="team-subsystems-title">Explore our <em>subsystems.</em></h2>
+        <p>From aerodynamics and vehicle dynamics to powertrain, software, and outreach, discover the teams behind each part of Ashwa Racing.</p>
+        <a class="btn-solid" href="subsystem.html">Explore all subsystems <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <section class="stat-bar" aria-label="Alumni network by the numbers">
+      <div class="container stat-bar-grid">
+        <div class="stat"><span class="stat-num" data-count="400" data-suffix="+">400+</span><span class="stat-label">Alumni</span></div>
+        <div class="stat"><span class="stat-num" data-count="23">23</span><span class="stat-label">Years Active</span></div>
+        <div class="stat"><span class="stat-num" data-count="100" data-suffix="+">100+</span><span class="stat-label">Companies</span></div>
+        <div class="stat"><span class="stat-num" data-count="12" data-suffix="+">12+</span><span class="stat-label">Countries</span></div>
+      </div>
+    </section>
+
+    <section class="al-section al-testimonials" id="alumni" aria-labelledby="voices-title">
+      <div class="container">
+        <div class="al-section-header"><p class="label">Our alumni</p><h2 id="voices-title">Once Ashwa, <em>always Ashwa.</em></h2></div>
+        <p class="al-cta-desc">Every prototype carries the work of students who came before. Hear from Ashwa Racing alumni and stay connected with the team.</p>
+        <div class="al-testi-track" id="al-testi-track" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Alumni testimonials"></div>
+        <div class="al-testi-controls" id="al-testi-controls" hidden>
+          <div class="al-testi-progress" aria-hidden="true"><span id="al-testi-bar"></span></div>
+          <div class="al-testi-nav">
+            <button class="al-testi-btn" id="al-testi-prev" type="button" aria-label="Previous testimonials"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7" /></svg></button>
+            <button class="al-testi-btn" id="al-testi-next" type="button" aria-label="Next testimonials"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="al-section al-section--alt al-cta" aria-labelledby="alumni-cta-title">
+      <div class="container"><p class="label">Stay connected</p><h2 id="alumni-cta-title">Keep the Ashwa <em>connection.</em></h2><p class="al-cta-desc">Are you an alumnus? Get back in touch, mentor current members, or just say hello.</p><a href="contact.html" class="btn-solid">Reach out</a></div>
+    </section>
   </main>
 
   <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to filters"><i class="fas fa-arrow-up"></i></button>
   <footer id="main-footer"></footer>
-  <script src="assets/js/components/header.js?v=25" defer></script>
+  <script src="assets/js/components/header.js?v=27" defer></script>
   <script src="assets/js/pages/team.js?v=2" defer></script>
+  <script src="assets/js/components/utils.js" defer></script>
+  <script src="assets/js/pages/alumni.js?v=3" defer></script>
   <script src="assets/js/components/theme.js?v=2" defer></script>
 </body>
 </html>

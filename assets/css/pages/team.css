@@ -302,3 +302,7 @@ html[data-theme="light"] .member-experience .member-close { color: #fff; }
   .member-card { animation: none; }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+.team-subsystems-cta { padding: clamp(52px, 7vw, 88px) 0; border-top: 1px solid var(--border); background: var(--section-bg); }
+.team-subsystems-cta h2 { margin: 12px 0 16px; color: var(--text-strong); font: 800 clamp(2.6rem, 5vw, 4.8rem)/.92 var(--display); text-transform: uppercase; }
+.team-subsystems-cta h2 em { color: var(--red); font: italic .9em/1 var(--ashwa, "Samarkan", serif); text-transform: none; }
+.team-subsystems-cta p:not(.label) { max-width: 62ch; margin-bottom: 24px; color: var(--text-soft); line-height: 1.7; }

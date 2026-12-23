@@ -1,24 +1,11 @@
 "use strict";
 
 const prefix = "/";
-const componentCacheVersion = "v2";
-
 async function loadComponent(id, path, callback) {
   try {
-    const cacheKey = `ashwa:component:${componentCacheVersion}:${path}`;
-    let html = "";
-    try {
-      html = sessionStorage.getItem(cacheKey) || "";
-    } catch (error) {}
-
-    if (!html) {
-      const response = await fetch(prefix + path, { cache: "force-cache" });
-      if (!response.ok) throw new Error(`${path} request failed (${response.status})`);
-      html = await response.text();
-      try {
-        sessionStorage.setItem(cacheKey, html);
-      } catch (error) {}
-    }
+    const response = await fetch(prefix + path, { cache: "no-store" });
+    if (!response.ok) throw new Error(`${path} request failed (${response.status})`);
+    const html = await response.text();
 
     const mount = document.getElementById(id);
     if (!mount) return;
@@ -137,7 +124,7 @@ async function loadLatestSiteUpdate() {
             <span class="site-update-toast__item-description">The newest issue from the Ashwa Racing newsletter archive.</span>
             <span class="site-update-toast__item-action">Read the newsletter <span aria-hidden="true">↗</span></span>
           </a>
-          <a class="site-update-toast__item site-update-toast__crowdfunding" href="/crowdfunding.html" target="_blank" rel="noopener noreferrer">
+          <a class="site-update-toast__item site-update-toast__crowdfunding" href="/sponsorship#packages" target="_blank" rel="noopener noreferrer">
             <span class="site-update-toast__item-label">Support the next build</span>
             <strong class="site-update-toast__item-title">Help Ashwa Racing get to the grid</strong>
             <span class="site-update-toast__item-description">Help fund the team’s journey to competition.</span>

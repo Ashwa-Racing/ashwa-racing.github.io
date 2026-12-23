@@ -30,6 +30,7 @@
   <link rel="stylesheet" href="assets/css/components/header.css?v=10">
   <link rel="stylesheet" href="assets/css/components/footer.css?v=52">
   <link rel="stylesheet" href="assets/css/pages/about.css?v=3">
+  <link rel="stylesheet" href="assets/css/pages/organization.css?v=3">
 </head>
 <body class="about-page">
   <div id="main-header"></div>
@@ -67,6 +68,14 @@
       </div>
     </section>
 
+    <section class="org-hero" id="organization" aria-labelledby="org-page-title"><div class="container org-hero-content">
+      <p class="label">People &amp; Leadership</p><h2 id="org-page-title">How we're <em>organised</em></h2>
+      <p>Ashwa is built by students, supported by alumni and advisors, and strengthened by the people who guide each project and subsystem.</p>
+    </div></section>
+    <section class="organization-structure" aria-label="Organization structure">
+      <div class="container org" id="org-chart"></div>
+    </section>
+
     <section class="about-work" id="our-work" aria-labelledby="work-title">
       <div class="about-work__head">
         <div><p class="section-label">02 / What we build</p><h2 id="work-title">Engineering<br><em>in motion.</em></h2></div>
@@ -96,7 +105,7 @@
 
     <section class="about-beyond" aria-labelledby="beyond-title">
       <div class="about-beyond__image" role="img" aria-label="Ashwa's hyperloop pod at European Hyperloop Week"></div>
-      <div class="about-beyond__body"><p class="section-label">04 / Beyond the circuit</p><h2 id="beyond-title">The same drive.<br><em>New frontiers.</em></h2><p>Our engineering community has also designed and built a hyperloop pod. The team was a finalist at European Hyperloop Week 2023 at ETH Zürich, taking student-built mobility research beyond the racetrack.</p><a class="about-text-link" href="organization.html">How Ashwa is organised <span aria-hidden="true">↗</span></a></div>
+      <div class="about-beyond__body"><p class="section-label">04 / Beyond the circuit</p><h2 id="beyond-title">The same drive.<br><em>New frontiers.</em></h2><p>Our engineering community has also designed and built a hyperloop pod. The team was a finalist at European Hyperloop Week 2023 at ETH Zürich, taking student-built mobility research beyond the racetrack.</p><a class="about-text-link" href="#organization">How Ashwa is organised <span aria-hidden="true">↗</span></a></div>
     </section>
 
     <section class="about-cta" aria-labelledby="about-cta-title">
@@ -107,6 +116,8 @@
   </main>
   <footer id="main-footer"></footer>
   <script src="assets/js/components/theme.js?v=2" defer></script>
-  <script src="assets/js/components/header.js?v=25" defer></script>
+  <script src="assets/js/components/header.js?v=27" defer></script>
+  <script src="assets/js/components/utils.js" defer></script>
+  <script src="assets/js/pages/organization.js" defer></script>
 </body>
 </html>

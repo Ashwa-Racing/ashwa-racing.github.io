@@ -58,4 +58,26 @@
 .sp-updates-form > button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 17px; border: 1px solid var(--red); background: var(--red); color: #fff; cursor: pointer; font: 800 .72rem/1 var(--display); letter-spacing: .09em; text-transform: uppercase; }
 .sp-updates-form > button:hover { background: var(--red-dark); }
 .sp-updates-form input:focus-visible,.sp-updates-form button:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.sp-support-split { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); align-items:start; gap:clamp(32px,5vw,72px); }
+.sp-crowdfund { position:sticky; top:calc(var(--nav-h) + 28px); padding:clamp(24px,3vw,40px); border:1px solid var(--border-strong); border-top:3px solid var(--red); background:var(--card-bg); color:var(--card-text); }
+.sp-crowdfund h2 { margin:14px 0 24px; color:var(--text-strong); font:800 clamp(2.8rem,5vw,5rem)/.9 var(--display); text-transform:uppercase; }
+.sp-crowdfund h2 em,.sp-contact-end h2 em { color:var(--red); font:italic .85em/1 var(--ashwa,"Samarkan",serif); text-transform:none; }
+.sp-crowdfund>p:not(.label) { margin:0 0 18px; color:var(--text-soft); font-size:.97rem; line-height:1.7; }
+.sp-crowdfund-status { display:flex; align-items:center; gap:10px; margin:26px 0 18px; color:var(--text-strong); font:700 .72rem/1.4 var(--display); letter-spacing:.1em; text-transform:uppercase; }
+.sp-crowdfund-status span { width:9px; height:9px; flex:0 0 auto; background:var(--red); box-shadow:0 0 0 4px var(--red-glow); }
+.sp-tier-panel { min-width:0; }
+.sp-tier-panel .sp-section-heading { display:block; margin-bottom:24px; }
+.sp-tier-panel .sp-section-heading>p { margin-top:14px; }
+.sp-tier-panel .sp-package-grid { grid-template-columns:1fr; gap:12px; }
+.sp-tier-panel .sp-package,.sp-tier-panel .sp-package:nth-child(4),.sp-tier-panel .sp-package:nth-child(5) { grid-column:auto; min-height:0; }
+.sp-tier-panel .sp-package { padding:24px; }
+.sp-tier-panel .sp-package h3 { margin-top:14px; }
+.sp-tier-panel .sp-package-summary { min-height:0; }
+.sp-contact-end { padding:clamp(52px,7vw,88px) 0; border-top:1px solid var(--border); background:var(--section-bg); }
+.sp-contact-end-inner { display:flex; align-items:center; justify-content:space-between; gap:28px; }
+.sp-contact-end h2 { margin-top:12px; color:var(--text-strong); font:800 clamp(2.5rem,5vw,4.5rem)/.92 var(--display); text-transform:uppercase; }
+.sp-contact-end-inner>a { color:var(--text-strong); font-size:clamp(1rem,2vw,1.35rem); font-weight:600; text-decoration-color:var(--red); text-underline-offset:6px; }
+.sp-contact-end-inner>a span { margin-left:10px; color:var(--red); }
+@media(max-width:900px) { .sp-support-split { grid-template-columns:1fr; } .sp-crowdfund { position:static; } }
+@media(max-width:650px) { .sp-contact-end-inner { align-items:flex-start; flex-direction:column; } }
 @media (max-width: 760px) { .sp-updates-inner { grid-template-columns: 1fr; gap: 24px; } }

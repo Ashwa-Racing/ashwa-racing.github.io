@@ -1,4 +1,9 @@
 .newsletters-page { background: var(--page-bg); }
+.newsletter-archive-heading { margin-bottom: 34px; }
+.newsletter-archive-heading h2 { margin: 8px 0 12px; color: var(--text-strong); font: 800 clamp(2.5rem, 5vw, 4.5rem)/.92 var(--display); text-transform: uppercase; }
+.newsletter-archive-heading h2 em { color: var(--red); font: italic .9em/1 var(--ashwa, "Samarkan", serif); text-transform: none; }
+.newsletter-archive-heading > p:last-child { max-width: 58ch; color: var(--text-soft); line-height: 1.65; }
+.newsletter-archive-section { border-top: 1px solid var(--border); }
 .newsletter-issue-landing { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 36%); gap: 10px 32px; align-items: center; max-width: 1100px; margin: 120px auto 30px; padding: 30px; border: 1px solid var(--border); border-top: 3px solid var(--red); background: var(--section-bg); }
 .newsletter-issue-landing__eyebrow { grid-column: 1 / -1; margin: 0; color: var(--red); font: 700 .68rem/1.2 var(--display); letter-spacing: .16em; }
 .newsletter-issue-landing h1 { margin: 0; color: var(--text-strong); font: 800 clamp(2rem, 5vw, 3.5rem)/.95 var(--display); text-transform: uppercase; }

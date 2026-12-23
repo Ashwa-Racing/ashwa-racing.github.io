@@ -317,7 +317,7 @@ def build_newsletter_pages() -> list[str]:
 
     month_names = ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
     type_names = {"general": "General", "hybrid": "Hybrid", "combustion": "Combustion", "alumni": "Alumni"}
-    template = _add_root_base((ROOT / "newsletters.html").read_text(encoding="utf-8"))
+    template = _add_root_base((ROOT / "scripts" / "templates" / "newsletter-issue.html").read_text(encoding="utf-8"))
     output_dir = OUTPUT / "newsletters"
     output_dir.mkdir(parents=True, exist_ok=True)
     urls = []
@@ -434,7 +434,7 @@ def populate_newsletter_archive() -> None:
             f'<h2 class="blog-card-title">{month_title}</h2><div class="newsletter-types">{"".join(issue_links)}</div></div></article>'
         )
 
-    page_path = OUTPUT / "newsletters.html"
+    page_path = OUTPUT / "blog.html"
     page = page_path.read_text(encoding="utf-8")
     page = re.sub(r'<p class="blog-toolbar-label" id="count"[^>]*>.*?</p>', f'<p class="blog-toolbar-label" id="count" aria-live="polite">{len(files)} newsletters</p>', page, count=1, flags=re.DOTALL)
     page = re.sub(r'(<div class="blog-filter" id="filter-bar"[^>]*>).*?(</div>)', lambda match: match.group(1) + "".join(year_buttons) + match.group(2), page, count=1, flags=re.DOTALL)
@@ -449,6 +449,7 @@ def build_sitemap(dynamic_urls: list[str]) -> None:
         html.unescape(url)
         for url in urls
         if not re.search(r"/blog-post(?:\?|$)|/blog/|/newsletters/", html.unescape(url))
+        and url.rstrip("/") != f"{SITE_URL}/newsletters"
     ]
     all_urls = sorted(set(urls + dynamic_urls))
     entries = "\n".join(f"  <url><loc>{html.escape(url)}</loc></url>" for url in all_urls)

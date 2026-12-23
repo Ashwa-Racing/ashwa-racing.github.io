@@ -11,9 +11,6 @@
     <loc>https://ashwaracing.org/aero</loc>
   </url>
   <url>
-    <loc>https://ashwaracing.org/alumni</loc>
-  </url>
-  <url>
     <loc>https://ashwaracing.org/blog</loc>
   </url>
   <url>
@@ -24,9 +21,6 @@
   </url>
   <url>
     <loc>https://ashwaracing.org/contact</loc>
-  </url>
-  <url>
-    <loc>https://ashwaracing.org/crowdfunding</loc>
   </url>
   <url>
     <loc>https://ashwaracing.org/drivetrain-hr</loc>
@@ -47,12 +41,6 @@
     <loc>https://ashwaracing.org/it</loc>
   </url>
   <url>
-    <loc>https://ashwaracing.org/newsletters</loc>
-  </url>
-  <url>
-    <loc>https://ashwaracing.org/organization</loc>
-  </url>
-  <url>
     <loc>https://ashwaracing.org/projects</loc>
   </url>
   <url>
@@ -65,10 +53,10 @@
     <loc>https://ashwaracing.org/sponsors</loc>
   </url>
   <url>
-    <loc>https://ashwaracing.org/sponsorship</loc>
+    <loc>https://ashwaracing.org/subsystem</loc>
   </url>
   <url>
-    <loc>https://ashwaracing.org/subsystem</loc>
+    <loc>https://ashwaracing.org/sponsorship</loc>
   </url>
   <url>
     <loc>https://ashwaracing.org/suspension-admin</loc>
