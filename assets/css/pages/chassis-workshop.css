@@ -24,9 +24,9 @@ body.cw-dark-body {
 }
 
 .container {
-  max-width: 1200px;
+  max-width: none;
   margin: 0 auto;
-  padding: 60px 20px;
+  padding: 60px 0;
 }
 
 /* Utilities */
@@ -170,7 +170,10 @@ h6 {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  padding: 100px 5%;
+  width: var(--wrap);
+  max-width: none;
+  margin-inline: auto;
+  padding: 100px 0;
   gap: 60px;
   max-width: 1800px;
   margin: 0 auto;
@@ -524,13 +527,14 @@ h6 {
 /* 6. ADVANCED PACKAGING (X-RAY SLIDER) */
 .xray-section {
   background-color: #111111;
-  padding: 6rem 2rem;
+  padding: 6rem 0;
   border-top: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .xray-container {
-  max-width: 1400px;
-  margin: 0 auto;
+  width: var(--wrap);
+  max-width: none;
+  margin-inline: auto;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -795,7 +799,7 @@ h6 {
 
   /* --- Global --- */
   .container {
-    padding: 32px 12px;
+    padding: 32px 0;
   }
 
   .mt-50 {
@@ -843,7 +847,7 @@ h6 {
 
   /* --- Philosophy Split --- */
   .split-section {
-    padding: 40px 4%;
+    padding: 40px 0;
     gap: 24px;
     flex-direction: column;
   }
@@ -972,7 +976,7 @@ h6 {
 
   /* --- X-Ray Slider --- */
   .xray-section {
-    padding: 3rem 1rem;
+    padding: 3rem 0;
   }
 
   .xray-container {
@@ -1023,7 +1027,7 @@ h6 {
 @media (max-width: 480px) {
 
   .container {
-    padding: 24px 8px;
+    padding: 24px 0;
   }
 
   .cw-hero-title {
@@ -1052,7 +1056,7 @@ h6 {
   }
 
   .split-section {
-    padding: 28px 3%;
+    padding: 28px 0;
     gap: 16px;
   }
 

@@ -45,7 +45,7 @@ html {
 ======================= */
 .engine-hero {
   position: relative;
-  padding: 160px 60px 120px;
+  padding: 160px var(--site-gutter) 120px;
   min-height: 80vh;
   text-align: center;
   display: flex;
@@ -123,10 +123,18 @@ html {
    PAGE CONTENT
 ======================= */
 .page-container {
-  max-width: 1400px;
-  padding: 80px 60px;
+  width: var(--wrap);
+  max-width: none;
+  margin-inline: auto;
+  padding: 80px 0;
   margin: 0 auto;
   position: relative;
+}
+
+.engine-section {
+  width: var(--wrap);
+  max-width: none;
+  margin-inline: auto;
 }
 
 section {
@@ -340,21 +348,21 @@ section h2 {
 ======================= */
 @media (max-width: 1024px) {
   .page-container {
-    padding: 60px 40px;
+    padding: 60px 0;
   }
 
   .engine-hero {
-    padding: 120px 40px 80px;
+    padding: 120px var(--site-gutter) 80px;
   }
 }
 
 @media (max-width: 768px) {
   .page-container {
-    padding: 40px 20px;
+    padding: 40px 0;
   }
 
   .engine-hero {
-    padding: 80px 20px;
+    padding: 80px var(--site-gutter);
   }
 
   .engine-hero h1 {
@@ -377,11 +385,11 @@ section h2 {
 
 @media (max-width: 480px) {
   .page-container {
-    padding: 20px;
+    padding: 20px 0;
   }
 
   .engine-hero {
-    padding: 60px 20px;
+    padding: 60px var(--site-gutter);
   }
 
   .engine-hero h1 {

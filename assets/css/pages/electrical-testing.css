@@ -14,7 +14,7 @@ body {
 
 /* shared container */
 .container {
-  max-width: 1200px;
+  max-width: none;
   margin: 0 auto;
 }
 
@@ -52,7 +52,7 @@ main section:not(.subsystem-hero) h2::after {
   position: relative;
   background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
   color: #fff;
-  padding: clamp(100px, 12vw, 140px) 6%;
+  padding: clamp(100px, 12vw, 140px) var(--site-gutter);
   overflow: hidden;
 }
 
@@ -184,7 +184,7 @@ main section:not(.subsystem-hero) h2::after {
 
 @media (max-width: 768px) {
   .subsystem-hero {
-    padding: 90px 20px;
+    padding: 90px var(--site-gutter);
   }
 
   .subsystem-hero::before {
@@ -204,7 +204,7 @@ main section:not(.subsystem-hero) h2::after {
 /* ===== SECTION BASE ===== */
 
 main section {
-  padding: clamp(70px, 8vw, 100px) 6%;
+  padding: clamp(70px, 8vw, 100px) var(--site-gutter);
   position: relative;
   transition: background 0.3s ease;
 }
@@ -495,7 +495,7 @@ main p {
 
 @media (max-width: 768px) {
   main section {
-    padding: 64px 20px;
+    padding: 64px var(--site-gutter);
   }
 
   .testing-stages {

@@ -38,9 +38,10 @@
 
 /* Base Container */
 .smp-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 60px 20px;
+  width: var(--wrap);
+  max-width: none;
+  margin-inline: auto;
+  padding: 60px 0;
 }
 
 /* Utilities */
@@ -234,8 +235,8 @@ h6 {
   /* Make width max */
   position: relative;
   z-index: 1;
-  padding: 0 40px;
-  /* Internal padding only */
+  padding: 0;
+  /* The parent hero wrapper supplies the shared site gutter. */
 }
 
 .smp-hero-title {
@@ -441,9 +442,10 @@ h6 {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 30px;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 5%;
+  width: var(--wrap);
+  max-width: none;
+  margin-inline: auto;
+  padding: 0;
 }
 
 .card-wrapper {

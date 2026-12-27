@@ -19,7 +19,7 @@ html[data-theme="light"] body.site-subsystem-page {
 }
 body.site-subsystem-page :is(h1,h2,h3,h4) { font-family: var(--display); }
 body.site-subsystem-page main { color: var(--text); }
-body.site-subsystem-page .page-container { width: var(--wrap); max-width: 1180px; margin-inline: auto; padding: clamp(44px, 6vw, 88px) 0; }
+body.site-subsystem-page .page-container { width: var(--wrap); max-width: none; margin-inline: auto; padding: clamp(44px, 6vw, 88px) 0; }
 body.site-subsystem-page #main-content.page-container { width: 100%; max-width: none; padding: 0; }
 body.site-subsystem-page :is(main,#main-content) > section:not(:is(.subsystem-hero,.cw-hero,.smp-hero,.hero,.it-hero,.engine-hero,.ss-hero,.proj-hero)) {
   position: relative;
@@ -28,7 +28,7 @@ body.site-subsystem-page :is(main,#main-content) > section:not(:is(.subsystem-he
   border-bottom: 1px solid var(--border);
 }
 body.site-subsystem-page :is(main,#main-content) > section:nth-of-type(even):not(:is(.subsystem-hero,.cw-hero,.smp-hero,.hero,.it-hero,.engine-hero,.ss-hero,.proj-hero)) { background-color: var(--page-bg); }
-body.site-subsystem-page :is(.container,.cw-main-content > section > .container,.smp-container) { width: var(--wrap); max-width: 1180px; margin-inline: auto; }
+body.site-subsystem-page :is(.container,.cw-main-content > section > .container,.smp-container) { width: var(--wrap); max-width: none; margin-inline: auto; }
 body.site-subsystem-page :is(.subsystem-hero,.cw-hero,.smp-hero,.hero,.it-hero,.engine-hero,.ss-hero,.proj-hero) {
   position: relative;
   min-height: clamp(430px, 68svh, 660px);
@@ -60,7 +60,7 @@ body.site-subsystem-page :is(.subsystem-hero-inner,.hero-container,.smp-hero .he
   position: relative;
   z-index: 1;
   width: min(100%, 1180px);
-  max-width: 1180px;
+  max-width: var(--content-width);
   margin-inline: auto;
 }
 body.site-subsystem-page :is(.subsystem-eyebrow,.section-label,.hero__tag,.hero-badge,.ss-eyebrow,.proj-eyebrow) {
@@ -116,7 +116,7 @@ body.site-subsystem-page :is(.build-mode,.placeholder-page,.under-construction) 
 .ss-hero-intro { max-width: 540px; }
 .ss-hero-image { position: relative; width: 100%; aspect-ratio: 1.7; max-height: 380px; border: 1px solid rgba(255,255,255,.16); background: #181a1f center 45% / cover no-repeat; box-shadow: 0 25px 70px rgba(0,0,0,.35); }
 .ss-hero-image::after { content: ""; position: absolute; inset: 0; border-top: 3px solid var(--red); background: linear-gradient(90deg, rgba(0,0,0,.16), transparent 65%); }
-.ss-content { width: var(--wrap); max-width: 1180px; margin-inline: auto; }
+.ss-content { width: var(--wrap); max-width: none; margin-inline: auto; }
 .ss-section-head { max-width: 720px; margin-bottom: 28px; }
 .ss-section-head p:last-child { color: var(--text-soft); }
 .ss-focus-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-top: 28px; }
