@@ -208,44 +208,12 @@
         buildCategoryNav(tier, sponsors);
         buildSection(tier, sponsors);
       });
-      buildHeroWall(data);
       if (!total) showError("Partner listings are being updated.");
       if (window.Ashwa?.reveal) window.Ashwa.reveal(container.querySelectorAll(".sp-tier-heading, .sp-card"));
     } catch (error) {
       console.error("Unable to load sponsor data.", error);
       showError("Partner listings could not be loaded. Please try again later.");
     }
-  }
-
-  function buildHeroWall(data) {
-    const wall = document.getElementById("hero-wall");
-    if (!wall || window.Ashwa?.prefersReducedMotion) return;
-    const logos = tiers.flatMap(tier => (Array.isArray(data[tier.key]) ? data[tier.key] : []).filter(s => s?.logo)).slice(0, 20);
-    if (!logos.length) return;
-    const grid = document.createElement("div");
-    grid.className = "sp-hero-wall-grid";
-    for (let columnIndex = 0; columnIndex < 5; columnIndex += 1) {
-      const column = document.createElement("div");
-      column.className = "sp-wall-col";
-      const track = document.createElement("div");
-      track.className = `sp-wall-track ${columnIndex % 2 ? "up" : "down"}`;
-      track.style.setProperty("--wall-duration", `${28 + columnIndex * 5}s`);
-      const items = logos.filter((_, index) => index % 5 === columnIndex);
-      [0, 1].forEach(() => items.forEach(sponsor => {
-        const tile = document.createElement("div");
-        tile.className = "sp-wall-chip";
-        const image = document.createElement("img");
-        image.src = logoUrl(sponsor.logo);
-        image.alt = "";
-        image.loading = "lazy";
-        image.decoding = "async";
-        tile.appendChild(image);
-        track.appendChild(tile);
-      }));
-      column.appendChild(track);
-      grid.appendChild(column);
-    }
-    wall.appendChild(grid);
   }
 
   function showError(message) {

@@ -1,49 +1,27 @@
 .sp-hero {
-  min-height: min(650px, 82svh);
+  min-height: 0;
   position: relative;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: flex-start;
   isolation: isolate;
   color: #fff;
   background: #08090c;
 }
 
-.sp-hero-bg,
-.sp-hero-overlay,
-.sp-hero-grid,
-.sp-hero-wall { position: absolute; inset: 0; pointer-events: none; }
-.sp-hero-bg {
-  z-index: -3;
-  background: url("https://assets.ashwaracing.org/cdn-cgi/image/width=1600,format=auto,quality=80/images/prototypes/RZ-X9-H/event/11.jpg") center 42% / cover no-repeat;
-  filter: brightness(.36) saturate(.65);
-  transform: scale(1.03);
-}
-.sp-hero-overlay { z-index: -1; background: linear-gradient(90deg, rgba(8,9,12,.94), rgba(8,9,12,.72) 48%, rgba(8,9,12,.3)), linear-gradient(0deg, #08090c 0, transparent 58%); }
-.sp-hero-grid { z-index: -1; opacity: .18; background-image: linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px); background-size: 64px 64px; mask-image: linear-gradient(90deg, black, transparent 85%); }
-.sp-hero-wall { z-index: -2; inset: -20% -4% -20% 48%; overflow: hidden; opacity: .5; mask-image: linear-gradient(90deg, transparent, black 24%, black 82%, transparent); }
-.sp-hero-wall-grid { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(5, minmax(100px, 1fr)); gap: 8px; transform: rotate(-9deg) scale(1.2); }
-.sp-wall-col { height: 100%; overflow: hidden; }
-.sp-wall-track { display: flex; flex-direction: column; gap: 8px; animation: sp-wall-up var(--wall-duration, 32s) linear infinite; }
-.sp-wall-track.down { animation-name: sp-wall-down; }
-.sp-wall-chip { flex: 0 0 96px; display: grid; place-items: center; padding: 16px; background: rgba(255,255,255,.9); }
-.sp-wall-chip img { width: 100%; height: 100%; object-fit: contain; }
-@keyframes sp-wall-up { to { transform: translateY(-50%); } }
-@keyframes sp-wall-down { from { transform: translateY(-50%); } to { transform: translateY(0); } }
-
-.sp-hero-content { width: var(--wrap); margin: auto auto 0; padding: clamp(112px, 17vh, 170px) 0 50px; position: relative; z-index: 1; }
+.sp-hero-content { width: var(--wrap); margin: 0 auto; padding: clamp(74px, 10vh, 112px) 0 34px; position: relative; z-index: 1; }
 .sp-eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; color: var(--red); font: 700 .78rem/1 var(--display); letter-spacing: .18em; text-transform: uppercase; }
 .sp-eyebrow > span:first-child { width: 28px; height: 2px; background: currentColor; }
 .sp-partner-count { color: rgba(255,255,255,.72); letter-spacing: .08em; }
-.sp-hero-title { max-width: 900px; color: #fff; font: 800 clamp(4.5rem, 10vw, 9rem)/.83 var(--display); letter-spacing: -.035em; text-transform: uppercase; }
+.sp-hero-title { max-width: 900px; color: #fff; font: 800 clamp(3.5rem, 7vw, 6.2rem)/.83 var(--display); letter-spacing: -.035em; text-transform: uppercase; }
 .sp-hero-title em { display: block; margin-top: .14em; color: var(--red); font-family: var(--ashwa); font-size: .9em; font-weight: 400; letter-spacing: -.04em; text-transform: none; }
-.sp-hero-desc { max-width: 550px; margin: 28px 0 28px; color: rgba(255,255,255,.8); font-size: clamp(1rem, 1.5vw, 1.125rem); line-height: 1.75; }
+.sp-hero-desc { max-width: 510px; margin: 17px 0 20px; color: rgba(255,255,255,.84); font-size: clamp(.92rem, 1.15vw, 1rem); line-height: 1.55; }
 .sp-cta { display: inline-flex; align-items: center; gap: 12px; padding: 0 0 8px; border-bottom: 2px solid var(--red); color: #fff; font: 700 .84rem/1.2 var(--display); letter-spacing: .1em; text-decoration: none; text-transform: uppercase; transition: gap .2s var(--expo), color .2s ease; }
 .sp-cta:hover { gap: 18px; color: var(--red); }
 .sp-cta:focus-visible, .tier-nav-btn:focus-visible, .sp-card-link:focus-visible { outline: 2px solid var(--red); outline-offset: 4px; }
 .tier-nav { position: relative; z-index: 2; display: flex; justify-content: center; background: rgba(8,9,12,.78); border-top: 1px solid rgba(255,255,255,.12); backdrop-filter: blur(12px); }
-.tier-nav-btn { flex: 1 1 120px; max-width: 220px; position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 15px 10px 17px; border-right: 1px solid rgba(255,255,255,.1); color: #fff; text-decoration: none; transition: background .2s ease; }
+.tier-nav-btn { flex: 1 1 120px; max-width: 220px; position: relative; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 10px 10px 12px; border-right: 1px solid rgba(255,255,255,.1); color: #fff; text-decoration: none; transition: background .2s ease; }
 .tier-nav-btn:hover { background: rgba(255,255,255,.08); }
 .tier-nav-btn::after { content: ""; position: absolute; right: 0; bottom: 0; left: 0; height: 3px; background: var(--tier-color, var(--red)); }
 .tier-nav-btn[data-tier="executive"] { --tier-color: #e8aa22; }
@@ -130,10 +108,7 @@
   .sp-grid-technical { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
-  .sp-hero { min-height: min(620px, 82svh); }
-  .sp-hero-bg { background-image: url("https://assets.ashwaracing.org/cdn-cgi/image/width=900,format=auto,quality=78/images/prototypes/RZ-X9-H/event/11.jpg"); }
-  .sp-hero-content { padding-bottom: 48px; }
-  .sp-hero-wall { inset-inline-start: 20%; opacity: .3; }
+  .sp-hero-content { padding-top: 68px; padding-bottom: 24px; }
   .tier-nav { justify-content: flex-start; overflow-x: auto; }
   .tier-nav-btn { flex: 0 0 112px; }
   .sp-grid-executive { grid-template-columns: 1fr; }
@@ -162,7 +137,7 @@
   .sp-gold-back-content { padding-bottom: 52px; }
 }
 @media (max-width: 460px) {
-  .sp-hero-title { font-size: clamp(4rem, 18vw, 6rem); }
+  .sp-hero-title { font-size: clamp(3.2rem, 13vw, 4.8rem); }
   .sp-grid-executive, .sp-grid-platinum, .sp-grid-gold { grid-template-columns: 1fr; }
   .sp-grid-gold { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sp-card-executive { flex-direction: column; min-height: 0; }
@@ -182,6 +157,5 @@
   .sp-gold-hint { font-size: .64rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .sp-wall-track { animation: none !important; }
   .sp-card, .sp-gold-inner, .sp-cta, .tier-nav-btn { transition: none; }
 }
