@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="assets/css/components/base.css?v=49">
   <link rel="stylesheet" href="assets/css/components/header.css?v=10">
   <link rel="stylesheet" href="assets/css/components/footer.css?v=52">
-  <link rel="stylesheet" href="assets/css/pages/projects.css?v=5">
+  <link rel="stylesheet" href="assets/css/pages/prototype-archive.css?v=7">
 
   <link rel="preload" as="fetch" href="/assets/data/projects.json" crossorigin>
 </head>
@@ -53,77 +53,25 @@
   <!-- ═══════════════════════════
        PROGRAMME INDEX
   ════════════════════════════ -->
-  <section class="projects-explorer" aria-label="Ashwa Racing project archive">
-    <aside class="garage-sidebar">
-      <nav class="garage-nav" id="prog-index-list" aria-label="Vehicle programmes"></nav>
-    </aside>
-
-  <!-- ═══════════════════════════
-       PROGRAMME VIEWER
-  ════════════════════════════ -->
-  <section class="prog-viewer" id="prog-viewer" aria-live="polite">
-
-    <!-- Identity bar -->
-    <div class="prog-identity" id="prog-identity">
-
-      <!-- Large background watermark code -->
-      <div class="prog-code-bg" id="prog-code-bg" aria-hidden="true"></div>
-
-      <div class="prog-identity-inner container">
-        <div class="prog-identity-left">
-          <div class="prog-code" id="prog-code">CV</div>
-          <div class="prog-identity-text">
-            <div class="prog-tag" id="prog-tag">Combustion Vehicle</div>
-            <h2 class="prog-title" id="prog-title"></h2>
-          </div>
-        </div>
-
+  <section class="prototype-archive" aria-label="Prototype archive">
+    <div class="prototype-years-panel">
+      <div class="prototype-years-rail">
+        <button class="prototype-years-arrow" id="prototype-years-newer" type="button" aria-label="Scroll to newer prototypes">&#8592;</button>
+        <nav class="prototype-years" id="prototype-years" aria-label="Prototype years"></nav>
+        <button class="prototype-years-arrow" id="prototype-years-older" type="button" aria-label="Scroll to older prototypes">&#8594;</button>
       </div>
     </div>
 
-    <!-- Main split: image + content -->
-    <div class="prog-split">
-
-      <!-- Left: image panel -->
-      <div class="prog-image-panel" id="prog-image-wrap" role="region" aria-roledescription="carousel" aria-label="Project photos" tabindex="0">
-        <div class="prog-image-accent" id="prog-image-accent"></div>
-        <img id="prog-image" src="" alt="" loading="lazy" draggable="false" tabindex="0" aria-label="Open project photo at full size">
-        <div class="prog-image-overlay"></div>
-
-        <div class="prog-photo-loading" id="prog-photo-loading" role="status" aria-live="polite" hidden>
-          <span class="prog-photo-spinner" aria-hidden="true"></span>
-          <span id="prog-photo-loading-text">Loading project photo</span>
+    <div class="prototype-showcase">
+      <header class="prototype-showcase-head">
+        <div>
+          <p class="prototype-showcase-kicker">ASHWA RACING ARCHIVE</p>
+          <h2><span id="prototype-active-year"></span> <em>Projects</em></h2>
         </div>
-
-        <div class="prog-photo-controls">
-          <div class="prog-photo-meta">
-            <div class="prog-slide-counter" id="prog-slide-counter" aria-label="Photo number">
-              <span id="slide-current">01</span>
-              <span class="slide-sep">/</span>
-              <span id="slide-total">01</span>
-            </div>
-            <span class="prog-photo-status" id="prog-photo-status" aria-live="polite"></span>
-          </div>
-          <div class="prog-carousel-dots" id="prog-carousel-dots" aria-label="Choose a project photo" hidden></div>
-          <span class="prog-carousel-hint" id="prog-carousel-hint" hidden>Swipe or drag to explore</span>
-        </div>
-
-        <!-- Year badge overlaid on image -->
-      </div>
-
-      <dialog class="project-image-dialog" id="project-image-dialog" aria-label="Expanded project photo">
-        <button class="project-image-dialog-close" id="project-image-dialog-close" type="button" aria-label="Close expanded photo">×</button>
-        <img id="project-image-large" alt="">
-      </dialog>
-
-      <!-- Right: content panel -->
-      <div class="prog-content" id="prog-content">
-        <!-- Injected by JS -->
-      </div>
-
+        <p id="prototype-year-summary" aria-live="polite"></p>
+      </header>
+      <div class="prototype-grid" id="prototype-grid" aria-live="polite"></div>
     </div>
-
-  </section>
   </section>
 
   </main>
@@ -132,7 +80,7 @@
 
   <script src="assets/js/components/theme.js?v=2" defer></script>
   <script src="assets/js/components/utils.js" defer></script>
-  <script src="assets/js/pages/projects.js?v=7" defer></script>
+  <script src="assets/js/pages/prototypes.js?v=6" defer></script>
   <script src="assets/js/components/header.js?v=27" defer></script>
 </body>
 </html>
