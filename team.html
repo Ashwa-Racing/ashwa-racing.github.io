@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="assets/css/components/base.css?v=49">
   <link rel="stylesheet" href="assets/css/components/header.css?v=10">
   <link rel="stylesheet" href="assets/css/components/footer.css?v=52">
-  <link rel="stylesheet" href="assets/css/pages/team.css">
+  <link rel="stylesheet" href="assets/css/pages/team.css?v=9">
   <link rel="stylesheet" href="assets/css/pages/alumni.css?v=3">
 </head>
 <body class="team-page">
@@ -38,52 +38,14 @@
 
 
   <main>
-    <section class="team-hero" aria-labelledby="team-title">
-      <div class="team-hero__content">
-        <p class="team-eyebrow">RV College of Engineering <span>·</span> 23 Years of Ashwa</p>
-        <h1 id="team-title">Driven by<br><em>people.</em></h1>
-        <p class="team-hero__intro">A team of student engineers, designers, and problem-solvers building what comes next in motorsport.</p>
-        <a class="team-hero__link" href="#filters-start">Meet the team <span aria-hidden="true">↓</span></a>
-      </div>
-      <div class="team-hero__image" role="img" aria-label="Ashwa Racing team and car at a competition"></div>
-      <div class="team-hero__index" aria-hidden="true">ASHWA / PEOPLE / 01</div>
-    </section>
-
     <section class="team-filters" id="filters-start" aria-label="Filter team roster">
       <div class="team-filters__inner">
-        <div class="filter-group">
-          <div class="filter-group-label">Season</div>
-          <div class="filter-row">
-            <button class="nav-arrow" id="year-left" type="button" aria-label="Previous season"><i class="fas fa-chevron-left"></i></button>
-            <div id="year-filter" class="filter-scroll"><div class="year-item spacer"></div><div class="year-item spacer"></div></div>
-            <button class="nav-arrow" id="year-right" type="button" aria-label="Next season"><i class="fas fa-chevron-right"></i></button>
+        <div class="filter-group filter-group--years">
+          <div class="filter-group-label team-year-label"><span>Season</span><span class="team-year-hint">Scroll to explore <i class="fas fa-arrow-right" aria-hidden="true"></i></span></div>
+          <div class="team-year-rail">
+            <div id="year-filter" class="filter-scroll team-years" tabindex="0" role="region" aria-label="Team seasons. Scroll horizontally to see other years."><div class="year-item spacer"></div><div class="year-item spacer"></div></div>
           </div>
         </div>
-        <div class="filter-divider"></div>
-        <div class="filter-group">
-          <div class="filter-group-label">Subsystem</div>
-          <div class="filter-row">
-            <button class="nav-arrow" id="subsystem-left" type="button" aria-label="Previous subsystem"><i class="fas fa-chevron-left"></i></button>
-            <div id="subsystem-filter" class="filter-scroll">
-              <div class="year-item spacer"></div>
-              <div class="year-item" data-subsystem="All" data-desc="Meet the people working across every part of Ashwa Racing."><button type="button" class="filter-btn active">All</button></div>
-              <div class="year-item" data-subsystem="Leads" data-desc="The leadership team guiding the project and bringing every subsystem together."><button type="button" class="filter-btn">Leads</button></div>
-              <div class="year-item" data-subsystem="Aero" data-desc="Shaping aerodynamic performance through design, simulation, and testing."><button type="button" class="filter-btn">Aero</button></div>
-              <div class="year-item" data-subsystem="Brakes &amp; Logistics" data-desc="Developing reliable braking systems and keeping the team moving."><button type="button" class="filter-btn">Brakes &amp; Logistics</button></div>
-              <div class="year-item" data-subsystem="Chassis &amp; Workshop Management" data-desc="Designing and building the structure at the heart of every car."><button type="button" class="filter-btn">Chassis &amp; Workshop Management</button></div>
-              <div class="year-item" data-subsystem="Drivetrain &amp; Human Resources" data-desc="Powertrain development, team operations, and the systems that drive us forward."><button type="button" class="filter-btn">Drivetrain &amp; Human Resources</button></div>
-              <div class="year-item" data-subsystem="Electrical &amp; Testing" data-desc="Electrical systems, instrumentation, and track-side validation."><button type="button" class="filter-btn">Electrical &amp; Testing</button></div>
-              <div class="year-item" data-subsystem="Steering &amp; Finance" data-desc="Developing steering systems and managing team budgets and resources."><button type="button" class="filter-btn">Steering &amp; Finance</button></div>
-              <div class="year-item" data-subsystem="Suspension &amp; Admin" data-desc="Tuning vehicle dynamics while keeping the project coordinated."><button type="button" class="filter-btn">Suspension &amp; Admin</button></div>
-              <div class="year-item" data-subsystem="IT" data-desc="Building the digital tools and systems that support the team."><button type="button" class="filter-btn">IT</button></div>
-              <div class="year-item" data-subsystem="Sponsorship, Marketing &amp; Public Relations" data-desc="Sharing our work and building relationships with our partners."><button type="button" class="filter-btn">Sponsorship, Marketing &amp; Public Relations</button></div>
-              <div class="year-item" data-subsystem="Engine" data-desc="Developing and refining the power unit for performance, reliability, and response."><button type="button" class="filter-btn">Engine</button></div>
-              <div class="year-item spacer"></div>
-            </div>
-            <button class="nav-arrow" id="subsystem-right" type="button" aria-label="Next subsystem"><i class="fas fa-chevron-right"></i></button>
-          </div>
-        </div>
-        <div id="subsystem-desc" class="subsystem-desc" aria-live="polite"><span class="desc-tag">All Subsystems</span><span class="desc-text">Meet the people working across every part of Ashwa Racing.</span></div>
       </div>
     </section>
 
@@ -92,7 +54,7 @@
         <div><p class="section-label">The people behind the machine</p><h2 id="roster-heading">Full team</h2></div>
         <p id="member-count" class="member-count" aria-live="polite">Loading roster</p>
       </header>
-      <div id="member-profiles-grid" class="member-grid" aria-live="polite"></div>
+      <div id="member-profiles-grid" class="member-groups" aria-live="polite"></div>
     </section>
 
     <section class="team-subsystems-cta" aria-labelledby="team-subsystems-title">
@@ -135,7 +97,7 @@
   <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to filters"><i class="fas fa-arrow-up"></i></button>
   <footer id="main-footer"></footer>
   <script src="assets/js/components/header.js?v=27" defer></script>
-  <script src="assets/js/pages/team.js?v=2" defer></script>
+  <script src="assets/js/pages/team.js?v=8" defer></script>
   <script src="assets/js/components/utils.js" defer></script>
   <script src="assets/js/pages/alumni.js?v=3" defer></script>
   <script src="assets/js/components/theme.js?v=2" defer></script>

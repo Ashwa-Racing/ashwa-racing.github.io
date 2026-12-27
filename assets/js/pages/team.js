@@ -37,19 +37,23 @@ const teamReady = loadTeam().catch(err => {
 // ─── State ────────────────────────────────────────────────────
 // Initialised to null; set properly on first render from dynamic year list
 let activeYear      = null;
-let activeSubsystem = "All";
-const SUBSYSTEM_ALIASES = {
-  "Aero": ["Aero", "Aerodynamics"],
-  "Brakes & Logistics": ["Brakes", "Brakes & Logistics"],
-  "Chassis & Workshop Management": ["Chassis", "Chassis & Workshop Management"],
-  "Drivetrain & Human Resources": ["Drivetrain", "Drivetrain & Human Resources"],
-  "Electrical & Testing": ["Electrical", "Electrical & Testing"],
-  "Steering & Finance": ["Steering & Finance", "Steering", "Finance"],
-  "Suspension & Admin": ["Suspension", "Suspension & Admin"],
-  "IT": ["IT"],
-  "Sponsorship, Marketing & Public Relations": ["SMP", "Sponsorship", "Marketing & Public Relations", "Sponsorship, Marketing & Public Relations"],
-  "Engine": ["Engine", "Engine systems"]
+const SUBSYSTEM_TITLES = {
+  "Leads": "Leadership",
+  "Aero": "Aerodynamics",
+  "Aerodynamics": "Aerodynamics",
+  "Brakes": "Brakes & Logistics",
+  "Chassis": "Chassis & Workshop Management",
+  "Drivetrain": "Drivetrain & Human Resources",
+  "Electrical": "Electrical & Testing",
+  "Steering": "Steering & Finance",
+  "Finance": "Steering & Finance",
+  "Suspension": "Suspension & Admin",
+  "SMP": "Sponsorship, Marketing & Public Relations",
+  "Sponsorship": "Sponsorship, Marketing & Public Relations",
+  "Marketing & Public Relations": "Sponsorship, Marketing & Public Relations",
+  "Engine systems": "Engine"
 };
+const SUBSYSTEM_ORDER = ["Leadership", "Aerodynamics", "Brakes & Logistics", "Chassis & Workshop Management", "Drivetrain & Human Resources", "Electrical & Testing", "Steering & Finance", "Suspension & Admin", "IT", "Sponsorship, Marketing & Public Relations", "Engine"];
 const profileParams = new URLSearchParams(window.location.search);
 const profileName = profileParams.get("member");
 const profileYear = profileParams.get("year");
@@ -58,10 +62,8 @@ let profileDialog = null;
 // ─── DOM refs ──────────────────────────────────────────────────
 const grid        = document.getElementById("member-profiles-grid");
 const countEl     = document.getElementById("member-count");
-const descBox     = document.getElementById("subsystem-desc");
 const rosterHeading = document.getElementById("roster-heading");
 const yearFilter  = document.getElementById("year-filter");
-const subFilter   = document.getElementById("subsystem-filter");
 
 const PROFILE_BASE           = "https://assets.ashwaracing.org/images/team/members/";
 const DEFAULT_PROFILE_IMAGE  = "https://assets.ashwaracing.org/images/team/default.webp";
@@ -101,28 +103,30 @@ function createMemberCard(member) {
   const githubLink = member.social.github
     ? `<a href="${member.social.github}" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>`
     : "";
-  const gmailLink = member.social.gmail
-    ? `<a href="mailto:${member.social.gmail}" aria-label="Email"><i class="fas fa-envelope"></i></a>`
+  const email = member.email || member.social.gmail || "";
+  const gmailLink = email
+    ? `<a href="mailto:${email}" aria-label="Email ${email}"><i class="fas fa-envelope"></i><span>${email}</span></a>`
     : "";
 
-  // Easter egg canvas
-  const easterEggCanvas = member.easterEgg
-    ? `<div class="member-3d"><canvas></canvas></div>`
+  // Akshay's hand-built 3D card character
+  const easterEggCanvas = member.name === "N Akshay Urs"
+    ? `<div class="member-3d"><canvas></canvas><button class="member-3d-close" type="button" aria-label="Close 3D Akshay">CLOSE ×</button></div>`
     : "";
 
   const hasExperience = Boolean(member.experience?.trim());
-  const experienceHTML = hasExperience
-    ? `<div class="member-experience" aria-label="Contribution">
-        <p>${member.experience}</p>
-        <button class="member-close" type="button" aria-label="Close contribution">Close <span aria-hidden="true">&times;</span></button>
-      </div>`
-    : "";
   // Subsystem display — strip duplicate entries cleanly
   const uniqueSubs = [...new Set(member.subsystem)].join(" · ");
 
   const profileUrl = new URL(window.location.href);
   profileUrl.searchParams.set("member", member.name);
   profileUrl.searchParams.set("year", member.year);
+  const detailsHTML = `<div class="member-experience" aria-label="More about ${member.name}">
+      ${hasExperience ? `<p>${member.experience}</p>` : ""}
+      <p class="member-detail-subsystem">${uniqueSubs}</p>
+      <div class="member-social">${linkedinLink}${githubLink}${gmailLink}</div>
+      <button class="member-close" type="button" aria-label="Close details">Close <span aria-hidden="true">&times;</span></button>
+    </div>`;
+
   card.innerHTML = `
     ${easterEggCanvas}
 
@@ -135,18 +139,17 @@ function createMemberCard(member) {
           class="member-img"
         >
       </div>
-      <a class="member-name member-profile-link" href="${profileUrl.pathname}?${profileUrl.searchParams.toString()}">${member.name}</a>
+      ${email ? `<a class="member-mail-hint" href="mailto:${email}" aria-label="Email ${member.name}"><i class="fas fa-envelope" aria-hidden="true"></i></a>` : ""}
+      ${detailsHTML}
     </div>
     <div class="member-card-content">
+      <a class="member-name member-profile-link" href="${profileUrl.pathname}?${profileUrl.searchParams.toString()}">${member.name}</a>
       <p class="member-role">${member.roles.join(" · ")}</p>
-      <p class="member-subsystem">${uniqueSubs}</p>
-      <div class="member-social">${linkedinLink}${githubLink}${gmailLink}</div>
-      ${hasExperience ? '<button class="member-expand" type="button" aria-expanded="false">Read contribution <span aria-hidden="true">+</span></button>' : ""}
+      <button class="member-expand" type="button" aria-expanded="false" aria-label="Show details for ${member.name}"><span aria-hidden="true">+</span></button>
     </div>
-    ${experienceHTML}
   `;
 
-  if (hasExperience) {
+  {
     const expandButton = card.querySelector(".member-expand");
     card.classList.add("has-more");
     expandButton.addEventListener("click", () => {
@@ -210,31 +213,42 @@ function roleSortWeight(member) {
 }
 
 // ─── Render ────────────────────────────────────────────────────
-function renderMembers(year, subsystem) {
+function subsystemTitle(label) {
+  return SUBSYSTEM_TITLES[label] || label || "Other";
+}
+
+function renderMembers(year) {
   grid.style.opacity = "0";
 
   setTimeout(() => {
+    document.querySelectorAll(".member-3d").forEach(stage => stage.remove());
     grid.innerHTML = "";
 
     const results = teamData
-      .filter(m =>
-        m.year === year &&
-        (subsystem === "All" || (SUBSYSTEM_ALIASES[subsystem] || [subsystem]).some(label => m.subsystem.includes(label)))
-      )
+      .filter(member => member.year === year)
       .sort((a, b) => roleSortWeight(a) - roleSortWeight(b));
+    const groupedMembers = new Map();
 
-    // Update count
+    results.forEach(member => {
+      const labels = [...new Set((member.subsystem || []).map(subsystemTitle))];
+      (labels.length ? labels : ["Other"]).forEach(label => {
+        if (!groupedMembers.has(label)) groupedMembers.set(label, []);
+        groupedMembers.get(label).push(member);
+      });
+    });
+    const groups = [...groupedMembers.entries()].sort(([a], [b]) => {
+      const aIndex = SUBSYSTEM_ORDER.indexOf(a);
+      const bIndex = SUBSYSTEM_ORDER.indexOf(b);
+      return (aIndex < 0 ? SUBSYSTEM_ORDER.length : aIndex) - (bIndex < 0 ? SUBSYSTEM_ORDER.length : bIndex) || a.localeCompare(b);
+    });
+
     if (countEl) {
       countEl.textContent = results.length
-        ? `${results.length} member${results.length !== 1 ? "s" : ""}`
+        ? `${results.length} member${results.length === 1 ? "" : "s"} · ${groups.length} subsystems`
         : "—";
     }
 
-    // Update dynamic heading
-    if (rosterHeading) {
-      const sub = subsystem === "All" ? "Full Team" : subsystem;
-      rosterHeading.textContent = `${sub} — ${year}`;
-    }
+    if (rosterHeading) rosterHeading.textContent = `Full Team — ${year}`;
 
     if (results.length === 0) {
       grid.innerHTML = `
@@ -243,16 +257,27 @@ function renderMembers(year, subsystem) {
           <p>No members found for this filter.</p>
         </div>`;
     } else {
-      results.forEach((member, i) => {
-        const card = createMemberCard(member);
-        card.style.animationDelay = `${i * 0.055}s`;
+      let cardIndex = 0;
+      groups.forEach(([label, members], groupIndex) => {
+        const section = document.createElement("section");
+        section.className = "team-subsystem-group";
+        section.setAttribute("aria-labelledby", `team-subsystem-${groupIndex}`);
+        section.innerHTML = `<header class="team-subsystem-heading"><div><span class="team-subsystem-index">Subsystem ${String(groupIndex + 1).padStart(2, "0")}</span><h3 id="team-subsystem-${groupIndex}"></h3></div><span class="team-subsystem-count"></span></header><div class="member-grid"></div>`;
+        section.querySelector("h3").textContent = label;
+        section.querySelector(".team-subsystem-count").textContent = `${members.length} member${members.length === 1 ? "" : "s"}`;
+        const memberGrid = section.querySelector(".member-grid");
 
-        if (member.easterEgg) {
-          card.classList.add("easter-egg");
-          initCard3D(card);
-        }
+        members.forEach(member => {
+          const card = createMemberCard(member);
+          card.style.animationDelay = `${cardIndex++ * 0.055}s`;
+          if (member.name === "N Akshay Urs") {
+            card.classList.add("easter-egg");
+            initCard3D(card);
+          }
+          memberGrid.appendChild(card);
+        });
 
-        grid.appendChild(card);
+        grid.appendChild(section);
       });
     }
 
@@ -267,23 +292,20 @@ function closeMemberProfile() {
 function finishMemberProfile() {
   if (!profileDialog) return;
 
-  activeSubsystem = "All";
-  subFilter.querySelectorAll(".filter-btn").forEach(btn => {
-    const isAll = btn.closest(".year-item")?.dataset.subsystem === "All";
-    btn.classList.toggle("active", isAll);
-  });
-
   const targetYear = profileDialog.dataset.year;
   activeYear = targetYear;
   yearFilter.querySelectorAll(".year-item").forEach(item => {
-    item.querySelector(".filter-btn")?.classList.toggle("active", item.dataset.year === targetYear);
+    const isActive = item.dataset.year === targetYear;
+    item.classList.toggle("is-active", isActive);
+    item.querySelector(".filter-btn")?.classList.toggle("active", isActive);
   });
+  updateYearNavigation();
 
   const url = new URL(window.location.href);
   url.searchParams.delete("member");
   url.searchParams.set("year", targetYear);
   window.history.replaceState({}, "", `${url.pathname}?${url.searchParams.toString()}${url.hash}`);
-  renderMembers(targetYear, "All");
+  renderMembers(targetYear);
   document.getElementById("filters-start")?.scrollIntoView({ block: "start", behavior: "smooth" });
 }
 
@@ -329,23 +351,20 @@ function openMemberProfile(member) {
 // ─── 3D Easter Egg ────────────────────────────────────────────
 let threeReady;
 function loadThree() {
-  if (window.THREE) return Promise.resolve(window.THREE);
   if (!threeReady) {
-    threeReady = new Promise((resolve, reject) => {
-      const script = document.createElement("script");
-      script.src = "https://unpkg.com/three@0.158.0/build/three.min.js";
-      script.async = true;
-      script.onload = () => resolve(window.THREE);
-      script.onerror = () => reject(new Error("Three.js failed to load"));
-      document.head.appendChild(script);
-    });
+    threeReady = Promise.all([
+      import("https://esm.sh/three@0.160.0")
+    ]).then(([THREE]) => THREE);
   }
   return threeReady;
 }
 
 function initCard3D(card) {
-  const canvas = card.querySelector(".member-3d canvas");
+  const stage = card.querySelector(".member-3d");
+  const canvas = stage?.querySelector("canvas");
   if (!canvas) return;
+  // Keep the fullscreen scene outside the animated/overflow-clipped card.
+  document.body.appendChild(stage);
 
   let initialized = false;
   let running = false;
@@ -366,12 +385,13 @@ function initCard3D(card) {
       if (!card.isConnected) return;
 
       const scene = new THREE.Scene();
-      const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
-      camera.position.z = 2.5;
+      const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 100);
+      camera.position.set(0, 0, 7.2);
+      camera.lookAt(0, 0, 0);
       const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
 
       resize = () => {
-        const r = card.getBoundingClientRect();
+        const r = { width: window.innerWidth, height: window.innerHeight };
         if (!r.width || !r.height) return;
         renderer.setSize(r.width, r.height, false);
         camera.aspect = r.width / r.height;
@@ -379,24 +399,30 @@ function initCard3D(card) {
       };
 
       resize();
-      scene.add(new THREE.HemisphereLight(0xffffff, 0x222222, 1.2));
+      scene.add(new THREE.HemisphereLight(0xffffff, 0x24202c, 2));
+      const keyLight = new THREE.DirectionalLight(0xffd8b0, 3);
+      keyLight.position.set(3, 4, 5);
+      scene.add(keyLight);
+      const rimLight = new THREE.PointLight(0xe90024, 28, 8);
+      rimLight.position.set(-2, 1, -2);
+      scene.add(rimLight);
 
-      const tex = new THREE.TextureLoader().load(
-        "https://assets.ashwaracing.org/images/team/members/2026/easteregg.png",
-        () => renderer.render(scene, camera)
-      );
-      if (THREE.SRGBColorSpace) tex.colorSpace = THREE.SRGBColorSpace;
-      tex.anisotropy = renderer.capabilities.getMaxAnisotropy();
-
-      const mat = new THREE.MeshStandardMaterial({ map: tex });
-      const cube = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), [mat, mat, mat, mat, mat, mat]);
+      // Akshay on all six faces. Maximum cube. Minimum subtlety.
+      const facePhoto = await new THREE.TextureLoader().loadAsync("/assets/images/akshay-urs-texture.webp");
+      if (THREE.SRGBColorSpace) facePhoto.colorSpace = THREE.SRGBColorSpace;
+      const photoMaterial = new THREE.MeshBasicMaterial({ map: facePhoto });
+      const cube = new THREE.Mesh(new THREE.BoxGeometry(2.4, 2.4, 2.4), Array(6).fill(photoMaterial));
       scene.add(cube);
 
       animate = () => {
         if (!running) return;
         requestAnimationFrame(animate);
-        cube.rotation.y += 0.01;
-        cube.rotation.x += 0.005;
+        const t = performance.now() * 0.001;
+        cube.rotation.x += 0.017 + Math.sin(t * 3.1) * 0.009;
+        cube.rotation.y += 0.024;
+        cube.rotation.z += 0.013 + Math.cos(t * 2.4) * 0.008;
+        cube.position.y = Math.sin(t * 3.5) * 0.16;
+        cube.position.z = Math.sin(t * 0.9) * 0.8;
         renderer.render(scene, camera);
       };
       running = true;
@@ -409,75 +435,101 @@ function initCard3D(card) {
 
   card.addEventListener("mouseenter", activate);
   card.addEventListener("focusin", activate);
-  card.addEventListener("mouseleave", () => { running = false; });
-  card.addEventListener("focusout", () => { running = false; });
+  card.addEventListener("mouseenter", () => stage.classList.add("is-visible"));
+  card.addEventListener("focusin", () => stage.classList.add("is-visible"));
+  card.addEventListener("click", event => {
+    if (event.target.closest("a")) return;
+    card.classList.toggle("is-3d-active");
+    const pinned = card.classList.contains("is-3d-active");
+    stage.classList.toggle("is-pinned", pinned);
+    stage.classList.toggle("is-visible", pinned);
+    if (pinned) activate();
+    else running = false;
+  });
+  card.querySelector(".member-3d-close")?.addEventListener("click", event => {
+    event.stopPropagation();
+    card.classList.remove("is-3d-active");
+    stage.classList.remove("is-pinned", "is-visible");
+    running = false;
+    event.currentTarget.blur();
+  });
+  card.addEventListener("mouseleave", () => {
+    if (!card.classList.contains("is-3d-active")) {
+      stage.classList.remove("is-visible");
+      running = false;
+    }
+  });
+  card.addEventListener("focusout", () => {
+    if (!card.classList.contains("is-3d-active")) {
+      stage.classList.remove("is-visible");
+      running = false;
+    }
+  });
 }
 
 // ─── Filter Scroll Helper ─────────────────────────────────────
-function scrollStep(direction, wrapper, items) {
-  let activeIdx = -1;
-  for (let i = 0; i < items.length; i++) {
-    if (items[i].querySelector?.(".filter-btn.active")) { activeIdx = i; break; }
-  }
-  if (activeIdx === -1) activeIdx = 1;
-
-  let target = activeIdx + direction;
-  const last = items.length - 1;
-  if (target <= 0)    target = 1;
-  if (target >= last) target = last - 1;
-
-  const el = items[target];
-  const x  = el.offsetLeft - wrapper.clientWidth / 2 + el.clientWidth / 2;
-  wrapper.scroll({ left: x, behavior: "smooth" });
-  el.querySelector(".filter-btn")?.click();
-}
-
 // ─── Arrow Buttons ────────────────────────────────────────────
-document.getElementById("year-left").onclick  = () => scrollStep(-1, yearFilter, yearFilter.children);
-document.getElementById("year-right").onclick = () => scrollStep( 1, yearFilter, yearFilter.children);
-document.getElementById("subsystem-left").onclick  = () => scrollStep(-1, subFilter, subFilter.children);
-document.getElementById("subsystem-right").onclick = () => scrollStep( 1, subFilter, subFilter.children);
+function updateYearNavigation() {
+  const activeItem = yearFilter.querySelector(".year-item.is-active");
+  if (!activeItem || !yearFilter.clientWidth) return;
+  const inset = parseFloat(getComputedStyle(yearFilter).getPropertyValue("--year-rail-inset")) || 12;
+  const railWidth = Math.max(1, yearFilter.clientWidth - inset * 2);
+  const markerX = activeItem.offsetLeft - yearFilter.scrollLeft + activeItem.clientWidth / 2;
+  const start = Math.max(0, Math.min(100, ((markerX - inset) / railWidth) * 100));
+  yearFilter.style.setProperty("--year-progress-start", `${start}%`);
+}
+yearFilter.addEventListener("scroll", updateYearNavigation, { passive: true });
+window.addEventListener("resize", updateYearNavigation);
 
 // ─── Wheel Scroll ─────────────────────────────────────────────
-yearFilter.addEventListener("wheel", e => {
-  e.preventDefault();
-  scrollStep(e.deltaY > 0 ? 1 : -1, yearFilter, yearFilter.children);
+yearFilter.addEventListener("wheel", event => {
+  if (yearFilter.scrollWidth <= yearFilter.clientWidth) return;
+  const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
+  if (!delta) return;
+  event.preventDefault();
+  yearFilter.scrollLeft += delta;
+}, { passive: false });
+
+let yearRailDrag = null;
+let suppressYearRailClick = false;
+yearFilter.addEventListener("pointerdown", event => {
+  if (event.pointerType !== "mouse" || event.button !== 0) return;
+  yearRailDrag = { x: event.clientX, scrollLeft: yearFilter.scrollLeft, moved: false };
+  yearFilter.classList.add("is-dragging");
 });
-subFilter.addEventListener("wheel", e => {
-  e.preventDefault();
-  scrollStep(e.deltaY > 0 ? 1 : -1, subFilter, subFilter.children);
+window.addEventListener("pointermove", event => {
+  if (!yearRailDrag) return;
+  const distance = event.clientX - yearRailDrag.x;
+  if (Math.abs(distance) > 4) yearRailDrag.moved = true;
+  if (yearRailDrag.moved) yearFilter.scrollLeft = yearRailDrag.scrollLeft - distance;
 });
+window.addEventListener("pointerup", () => {
+  suppressYearRailClick = Boolean(yearRailDrag?.moved);
+  yearRailDrag = null;
+  yearFilter.classList.remove("is-dragging");
+});
+window.addEventListener("pointercancel", () => {
+  yearRailDrag = null;
+  yearFilter.classList.remove("is-dragging");
+});
+yearFilter.addEventListener("click", event => {
+  if (!suppressYearRailClick) return;
+  event.preventDefault();
+  event.stopPropagation();
+  suppressYearRailClick = false;
+}, true);
+yearFilter.addEventListener("keydown", event => {
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+    yearFilter.scrollBy({ left: event.key === "ArrowRight" ? 150 : -150, behavior: "smooth" });
+  } else if (event.key === "Home" || event.key === "End") {
+    event.preventDefault();
+    yearFilter.scrollTo({ left: event.key === "Home" ? 0 : yearFilter.scrollWidth, behavior: "smooth" });
+  }
+});
+// Subsystem groups are browsed vertically with the roster, so they have no filter wheel.
 
 // ─── Subsystem Filter Click ───────────────────────────────────
-subFilter.querySelectorAll(".filter-btn").forEach(btn => {
-  btn.addEventListener("click", () => {
-    const item = btn.closest(".year-item");
-    const val  = item.dataset.subsystem;
-
-    // Update description block
-    if (descBox) {
-      const tagEl  = descBox.querySelector(".desc-tag");
-      const textEl = descBox.querySelector(".desc-text");
-      const desc   = item.dataset.desc || "Members of Ashwa Racing.";
-      const label  = val === "All" ? "All Subsystems" : val.toUpperCase();
-
-      descBox.style.opacity = "0";
-      setTimeout(() => {
-        if (tagEl)  tagEl.textContent  = label;
-        if (textEl) textEl.textContent = desc;
-        descBox.style.opacity = "1";
-      }, 150);
-    }
-
-    subFilter.querySelectorAll(".filter-btn").forEach(x => x.classList.remove("active"));
-    btn.classList.add("active");
-    activeSubsystem = val;
-
-    // Nothing to render until the data has loaded and a year is selected
-    if (activeYear !== null) renderMembers(activeYear, activeSubsystem);
-  });
-});
-
 // ─── Back to Top ──────────────────────────────────────────────
 const backToTopBtn = document.getElementById("back-to-top");
 
@@ -522,9 +574,12 @@ window.addEventListener("DOMContentLoaded", async () => {
 
     btn.addEventListener("click", () => {
       yearFilter.querySelectorAll(".filter-btn").forEach(x => x.classList.remove("active"));
+      yearFilter.querySelectorAll(".year-item").forEach(x => x.classList.remove("is-active"));
       btn.classList.add("active");
+      item.classList.add("is-active");
       activeYear = year;
-      renderMembers(activeYear, activeSubsystem);
+      updateYearNavigation();
+      renderMembers(activeYear);
     });
 
     item.appendChild(btn);
@@ -536,10 +591,11 @@ window.addEventListener("DOMContentLoaded", async () => {
     || [...yearFilter.children].find(el => el.dataset.year);
   if (firstYearItem) {
     activeYear = firstYearItem.dataset.year;
+    firstYearItem.classList.add("is-active");
     firstYearItem.querySelector(".filter-btn").classList.add("active");
   }
 
-  renderMembers(activeYear, activeSubsystem);
+  renderMembers(activeYear);
   if (profileName) {
     const member = teamData.find(m => m.name === profileName && (!profileYear || m.year === profileYear));
     if (member) {
@@ -547,6 +603,8 @@ window.addEventListener("DOMContentLoaded", async () => {
       const matchingYear = [...yearFilter.children].find(el => el.dataset.year === member.year);
       if (matchingYear) {
         yearFilter.querySelectorAll(".filter-btn").forEach(btn => btn.classList.remove("active"));
+        yearFilter.querySelectorAll(".year-item").forEach(item => item.classList.remove("is-active"));
+        matchingYear.classList.add("is-active");
         matchingYear.querySelector(".filter-btn")?.classList.add("active");
       }
       openMemberProfile(member);
@@ -563,10 +621,6 @@ window.addEventListener("DOMContentLoaded", async () => {
       yearFilter.scrollLeft =
         firstYearItem.offsetLeft - yearFilter.clientWidth / 2 + firstYearItem.clientWidth / 2;
     }
-    const firstSubItem = [...subFilter.children].find(el => el.dataset.subsystem);
-    if (firstSubItem) {
-      subFilter.scrollLeft =
-        firstSubItem.offsetLeft - subFilter.clientWidth / 2 + firstSubItem.clientWidth / 2;
-    }
+    updateYearNavigation();
   }, 100);
 });
