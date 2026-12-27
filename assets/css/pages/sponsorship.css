@@ -25,6 +25,7 @@
 .sp-package:nth-child(4) { grid-column:2 / span 2; }
 .sp-package:nth-child(5) { grid-column:4 / span 2; }
 .sp-package--executive { --package-accent:#e8001d; }
+.sp-package--title { --package-accent:#e8001d; border-color:rgba(232,0,29,.72); background:linear-gradient(155deg,rgba(232,0,29,.09),var(--card-bg) 48%); }
 .sp-package--platinum { --package-accent:#91b8d8; }
 .sp-package--gold { --package-accent:#c59b45; }
 .sp-package--silver { --package-accent:#aeb5c0; }
