@@ -52,34 +52,44 @@ function sponsorLogoUrl(value) {
     : `https://assets.ashwaracing.org/cdn-cgi/image/width=420,format=auto,quality=78/images/sponsors/${filename}`;
 }
 
-function sponsorMarkup(sponsors = []) {
-  const validSponsors = sponsors.filter(sponsor => sponsor && (sponsor.name || sponsor.logo));
-  if (!validSponsors.length) {
+function sponsorMarkup(sponsors = {}) {
+  const tierLabels = {
+    executive: "Executive",
+    platinum: "Platinum",
+    gold: "Gold",
+    silver: "Silver",
+    technical: "Technical"
+  };
+  const tierOrder = ["executive", "platinum", "gold", "silver", "technical"];
+  const tiers = tierOrder.map(key => ({
+    key,
+    label: tierLabels[key],
+    sponsors: (Array.isArray(sponsors?.[key]) ? sponsors[key] : [])
+      .filter(sponsor => sponsor && (sponsor.name || sponsor.logo))
+  })).filter(tier => tier.sponsors.length);
+
+  if (!tiers.length) {
     return `<section class="prototype-sponsors"><h4>Season partners</h4><p class="prototype-sponsors-empty">Partner details coming soon.</p></section>`;
   }
 
-  const tiers = new Map();
-  validSponsors.forEach(sponsor => {
-    const tier = String(sponsor.tier || "Partners").trim() || "Partners";
-    if (!tiers.has(tier)) tiers.set(tier, []);
-    tiers.get(tier).push(sponsor);
-  });
-
-  const tierMarkup = [...tiers].map(([tier, tierSponsors]) => {
+  function tierMarkupFor({ label, sponsors: tierSponsors, key }) {
     const items = tierSponsors.map(sponsor => {
       const name = esc(sponsor.name || "Project partner");
       const logo = sponsor.logo
-        ? `<img src="${esc(sponsorLogoUrl(sponsor.logo))}" alt="" loading="lazy" decoding="async">`
-        : `<span class="prototype-sponsor-wordmark">${name}</span>`;
+        ? `<img class="footer-sponsor-logo" src="${esc(sponsorLogoUrl(sponsor.logo))}" alt="${name}" loading="lazy" decoding="async">`
+        : `<span class="footer-sponsor-fallback">${name}</span>`;
       const item = sponsor.url
         ? `<a href="${esc(sponsor.url)}" target="_blank" rel="noopener noreferrer" aria-label="${name}">${logo}</a>`
-        : `<span class="prototype-sponsor-logo">${logo}</span>`;
-      return `<div class="prototype-sponsor">${item}<span>${name}</span></div>`;
+        : `<span aria-label="${name}">${logo}</span>`;
+      return `<div class="footer-sponsor-partner footer-sponsor-partner--${key}">${item}</div>`;
     }).join("");
-    return `<section class="prototype-sponsor-tier"><h5>${esc(tier)}</h5><div class="prototype-sponsor-list">${items}</div></section>`;
-  }).join("");
+    const listClass = key === "technical" ? "footer-sponsor-partner-grid" : "prototype-sponsor-tier-list";
+    return `<section class="footer-sponsor-tier footer-sponsor-tier--${key} prototype-sponsor-tier" aria-label="${esc(label)} sponsors"><div class="${listClass}">${items}</div></section>`;
+  }
 
-  return `<section class="prototype-sponsors"><h4>Season partners</h4>${tierMarkup}</section>`;
+  const premium = tiers.filter(tier => tier.key === "executive" || tier.key === "platinum").map(tierMarkupFor).join("");
+  const standard = tiers.filter(tier => tier.key !== "executive" && tier.key !== "platinum").map(tierMarkupFor).join("");
+  return `<section class="prototype-sponsors"><h4>Season partners</h4>${premium ? `<div class="prototype-sponsor-premium">${premium}</div>` : ""}${standard ? `<div class="prototype-sponsor-standard">${standard}</div>` : ""}</section>`;
 }
 
 function projectCard(project, year, index) {
