@@ -116,7 +116,41 @@
             "event": "Rank",
             "result": "30/40"
           }
-        ]
+        ],
+        "sponsors":{
+          "executive" : [
+            {
+              "name": "RV College of Engineering",
+              "logo": "rvce.svg",
+              "url": "https://rvce.edu.in"
+            },
+            {
+              "name": "JSW",
+              "logo": "jsw.webp",
+              "url": "https://www.jsw.in/"
+            },
+            {
+              "name": "Sun Microsystems",
+              "logo": "sun.webp",
+              "url": "https://www.oracle.com/us/sun/index.htm"
+            }
+          ],
+          "platinum" : [
+            {
+              "name": "EFD Induction",
+              "logo": "efd.webp",
+              "url": "https://www.enrx.com/en/efd-induction"
+            },
+            {
+              "name": "Guhring",
+              "logo": "guhring.png",
+              "url": "https://www.guhring.com/"
+            }
+
+          ]
+        }
+
+        
       },
       "2006": {
         "images": [
@@ -215,7 +249,164 @@
             "event": "Formula SAE Australasia - Best Asian Entry Award",
             "result": "Awarded"
           }
-        ]
+        ],
+        "sponsors":{
+          "executive" : [
+            {
+              "name": "Ansys",
+              "logo": "ansys.svg",
+              "url": "https://ansys.synopsys.com/en-in"
+            },
+            {
+              "name": "Sun Microsystems",
+              "logo": "sun.webp",
+              "url": "https://www.oracle.com/us/sun/index.htm"
+            }
+          ],
+          "platinum" : [
+            {
+              "name": "RV College of Engineering",
+              "logo": "rvce.svg",
+              "url": "https://rvce.edu.in"
+            }
+          ],
+            "gold" : [
+            {
+              "name": "EFD Induction",
+              "logo": "efd.webp",
+              "url": "https://www.enrx.com/en/efd-induction"
+            },
+            {
+              "name": "Guhring",
+              "logo": "guhring.png",
+              "url": "https://www.guhring.com/"
+            },
+            {
+              "name": "Sansera Engineering",
+              "logo": "sansera.jpg",
+              "url": "https://sansera.in/"
+            },
+            {
+              "name": "Magod Laser",
+              "logo": "magodlaser.png",
+              "url": "https://www.magodlaser.in/"
+            },
+            {
+              "name": "Essar Steel",
+              "logo": "essar.jpg",
+              "url": "https://www.essar.com/"
+            }
+            ],
+            "silver" : [
+            {
+              "name": "Powertek",
+              "logo": "powertek.png",
+              "url": "https://www.powertekindia.com/"
+            },
+            {
+              "name": "Cauvery Ford",
+              "logo": "cauvery_ford.jpg",
+              "url": "https://www.cauveryford.com/"
+            },
+            {
+              "name": "Advaith Hyundai",
+              "logo": "advaith_hyundai.jpg",
+              "url": "https://www.advaithhyundai.com/"
+            },
+            {
+              "name": "Indian Bank",
+              "logo": "indian_bank.jpg",
+              "url": "https://indianbank.bank.in/en/"
+            }
+            ],
+            "technical" : [
+            {
+              "name": "BBS Motorsport",
+              "logo": "bbs.png",
+              "url": "https://www.bbs-motorsport.com/en/home/"
+            },
+            {
+              "name": "Stumpp Schuele & Somappa Springs",
+              "logo": "sss_springs.png",
+              "url": "https://www.ssssprings.com/"
+            },
+            {
+              "name": "Loctite",
+              "logo": "loctite.webp",
+              "url": "https://www.henkel.in/brands-and-businesses/loctite-657594"
+            },
+            {
+              "name": "Hoosier Tire",
+              "logo": "hoosier.png",
+              "url": "https://www.hoosiertire.com/"
+            },
+            {
+              "name": "Festo",
+              "logo": "festo.webp",
+              "url": "https://www.festo.com/in/en"
+            },
+            {
+              "name": "SolidWorks",
+              "logo": "solidworks.svg",
+              "url": "https://www.solidworks.com/"
+            },
+            {
+              "name": "Ricardo",
+              "logo": "ricardo.svg",
+              "url": "https://www.ricardo.com/"
+            },
+            {
+              "name": "AHK Indien",
+              "logo": "ahk_indien.png",
+              "url": "https://indien.ahk.de/"
+            },
+            {
+              "name": "Innovent Engineering",
+              "logo": "innovent_engg.png",
+              "url": "https://www.innoventengg.com/"
+            },
+            {
+              "name": "Methods Automotive",
+              "logo": "methods.png",
+              "url": "https://www.methods.co.in/"
+            },
+            {
+              "name": "Garrett",
+              "logo": "garrett.webp",
+              "url": "https://www.garrettmotion.com/"
+            },
+            {
+              "name": "HAL",
+              "logo": "hal.png",
+              "url": "https://hal-india.co.in/"
+            },
+            {
+              "name": "Autocar",
+              "logo": "autocar.png",
+              "url": "https://www.autocarindia.com/"
+            },
+            {
+              "name": "Confederation of Indian Industry",
+              "logo": "cii.webp",
+              "url": "https://www.cii.in/"
+            },
+            {
+              "name": "MoTeC",
+              "logo": "motec.webp",
+              "url": "https://www.motec.com.au/"
+            },
+            {
+              "name": "Stratasys",
+              "logo": "stratasys.png",
+              "url": "https://www.stratasys.com/en/"
+            },
+            {
+              "name": "Samm Tech",
+              "logo": "samm_tech.jpg",
+              "url": "https://www.justdial.com/Bangalore/Samm-Technologies-Peenya-Industrial-Area/080PXX80-XX80-110309103327-H3G4_BZDET"
+            }
+            ]
+        }
       },
       "2007": {
         "images": [
@@ -1609,7 +1800,245 @@
           "5th Position in EDP",
           "Overall 6th position in Formula Bharat 2026"
         ],
-        "badge": "First 3rd year combustion prototype"
+        "badge": "First 3rd year combustion prototype",
+         "sponsors" : {
+            "executive": [
+              {
+                "name": "RV College of Engineering",
+                "logo": "rvce.svg",
+                "url": "https://rvce.edu.in",
+                "description": "Founded in 1963, RV College of Engineering is an autonomous institution in Bengaluru offering undergraduate, postgraduate, and doctoral programmes. Its teaching and research across engineering disciplines help prepare students to solve practical technical challenges, making it a natural partner for a student racing team."
+              },
+              {
+                "name": "Adani Group",
+                "logo": "adani.svg",
+                "url": "https://www.adani.com/",
+                "description": "The Adani Group operates across infrastructure, energy and utilities, transport and logistics, and other industrial sectors. Its businesses build and run large-scale systems that connect energy, materials, mobility, and commerce across India."
+              },
+              {
+                "name": "Dynamatic Technologies",
+                "logo": "dynamatics.svg",
+                "url": "https://dynamatics.com/",
+                "description": "Dynamatic Technologies designs and manufactures precision-engineered products for aerospace, hydraulics, automotive, and metallurgical applications. Its work includes high-precision structures and components used in demanding environments, where reliability and manufacturing quality matter."
+              }
+            ],
+
+            "platinum": [
+              {
+                "name": "SKF",
+                "logo": "skf.svg",
+                "url": "https://www.skf.com/in",
+                "description": "SKF develops bearings, seals, lubrication systems, and related services for automotive and industrial applications, helping improve equipment reliability and efficiency."
+              },
+              {
+                "name": "Analog Devices",
+                "logo": "analogdevices.svg",
+                "url": "https://www.analog.com/en/index.html",
+                "description": "Analog Devices builds high-performance analog, mixed-signal, and digital signal-processing technologies that connect the physical and digital worlds."
+              },
+              {
+                "name": "Sansera Engineering",
+                "logo": "sansera.jpg",
+                "url": "https://sansera.in/",
+                "description": "Sansera engineers and manufactures precision-forged and machined components for automotive, aerospace, defence, and other industrial sectors."
+              },
+              {
+                "name": "VRL Logistics",
+                "logo": "vrl.svg",
+                "url": "https://vrlgroup.in/vrl_group_home.aspx",
+                "description": "VRL Logistics provides surface transport and parcel services through a nationwide network, serving businesses and communities across India."
+              },
+              {
+                "name": "Pegasys Systems",
+                "logo": "pegasyssystemspvtltd.png",
+                "url": "https://pegasyssystems.com/",
+                "description": "Pegasys Systems manufactures special-purpose machinery, including shaft-straightening, crack-detection, testing, inspection, and assembly systems."
+              },
+              {
+                "name": "Motul",
+                "logo": "motul.svg",
+                "url": "https://www.motul.com/en-IN",
+                "description": "Motul develops high-performance lubricants and fluids for road and track, with a long-standing presence in motorsport and industrial lubrication."
+              },
+              {
+                "name": "LAPP",
+                "logo": "lapp.svg",
+                "url": "https://www.lapp.com/en_US/us/",
+                "description": "LAPP provides cable, connectivity, and automation solutions designed for demanding industrial environments and applications."
+              },
+              {
+                "name": "Henkel",
+                "logo": "henkel.svg",
+                "url": "https://www.henkel.in/",
+                "description": "Henkel Adhesive Technologies develops adhesives, sealants, and functional coatings for manufacturing and mobility applications."
+              }
+            ],
+
+            "gold": [
+              {
+                "name": "Delhivery",
+                "logo": "delhivery.svg",
+                "url": "https://www.delhivery.com",
+                "description": "Delhivery provides technology-enabled logistics and supply-chain services, connecting businesses with customers across India."
+              }
+            ],
+
+            "silver": [
+              {
+                "name": "Fastolex",
+                "logo": "fastolex.png",
+                "url": "https://www.tatanexarc.com/company/fastolex-products-utn3938fas42bno/",
+                "description": "Fastolex Products supplies industrial fasteners, welding accessories, cable ties, drill bits, and related workshop essentials."
+              },
+              {
+                "name": "Speedworks",
+                "logo": "speedworks.png",
+                "url": "https://www.speedworks.cc/",
+                "description": "Speedworks is a Bengaluru-based automotive performance and tuning business serving drivers and enthusiasts."
+              },
+              {
+                "name": "Progressive Engineers",
+                "logo": "progressive-engineers.png",
+                "url": "https://www.progressiveengineers.co.in/",
+                "description": "Progressive Engineers provides engineering products and solutions for industrial automation, machinery, and electronic applications."
+              }
+            ],
+
+            "technical": [
+              {
+                "name": "Uniflex",
+                "logo": "uniflex.svg",
+                "url": "https://myuniflex.com/",
+                "description": "UNIFLEX manufactures hose and tube assemblies, fuel-injection pipes, fittings, adapters, and precision components for automotive, marine, and industrial applications."
+              },
+              {
+                "name": "Royal Brothers",
+                "logo": "royalbrothers.svg",
+                "url": "https://www.royalbrothers.com/bangalore/bike-rentals",
+                "description": "Royal Brothers connects riders with two-wheeler rentals, making motorcycles and scooters available for local trips and longer journeys."
+              },
+              {
+                "name": "Barrel Exhaust",
+                "logo": "barrelexhaust.webp",
+                "url": "https://www.barrelexhaust.com/",
+                "description": "Barrel Exhaust builds and supplies exhaust systems and components for automotive and motorsport applications."
+              },
+              {
+                "name": "BMC Air Filter",
+                "logo": "bmcairfilter.png",
+                "url": "https://www.bmcairfilters.com/en",
+                "description": "BMC develops air filtration products for cars, motorcycles, and motorsport, including high-performance air filters and intake systems."
+              },
+              {
+                "name": "Bender",
+                "logo": "bender.svg",
+                "url": "https://www.bender-in.com/",
+                "description": "Bender develops electrical safety products, including insulation monitoring and ground-fault detection systems for industrial and mobile power applications."
+              },
+              {
+                "name": "Elcoats",
+                "logo": "elcoats.png",
+                "url": "https://elcoats.com/",
+                "description": "Elcoats & Allied Industries provides aluminium anodizing, hard anodizing, chromatising, and electroless nickel finishing for industrial components."
+              },
+              {
+                "name": "Endless Customs",
+                "logo": "endlesscustoms.png",
+                "url": "https://www.instagram.com/endlesscustomsblr/?hl=en",
+                "description": "Endless Customs is a Bengaluru automotive customization workshop working with vehicle styling and bespoke modifications."
+              },
+              {
+                "name": "Ansys",
+                "logo": "ansys.svg",
+                "url": "https://www.ansys.com/en-in",
+                "description": "Ansys simulation software helps engineers model how products and systems behave under real-world operating conditions before they are built."
+              },
+              {
+                "name": "ICP India",
+                "logo": "icp.jpg",
+                "url": "http://www.icp-india.com/",
+                "description": "ICP India is a Bengaluru-based manufacturer of composite products and engineering materials used in industrial applications."
+              },
+              {
+                "name": "Impulse Power",
+                "logo": "impulsepower.jpg",
+                "url": "https://impulse-power.com/",
+                "description": "Impulse Power supplies lithium iron phosphate batteries designed for dependable starting power in motorcycles and other demanding applications."
+              },
+              {
+                "name": "Motousher",
+                "logo": "motousher.png",
+                "url": "https://www.motousher.com/",
+                "description": "Motousher supplies motorcycle parts, maintenance consumables, riding accessories, and components for adventure bikes."
+              },
+              {
+                "name": "Lion Circuits",
+                "logo": "lioncircuits.svg",
+                "url": "https://www.lioncircuits.com/",
+                "description": "Lion Circuits provides electronics manufacturing services, including printed circuit board fabrication and assembly for product teams."
+              },
+              {
+                "name": "Pankaj",
+                "logo": "pankaj.png",
+                "url": "https://pankaj.com/",
+                "description": "Pankaj Potentiometers manufactures precision potentiometers and position-sensing devices for automation, aerospace, instrumentation, and other engineering applications."
+              },
+              {
+                "name": "Magod Laser",
+                "logo": "magodlaser.png",
+                "url": "https://www.magodlaser.in/",
+                "description": "Magod Laser provides laser-based manufacturing services including sheet, tube, and 3D-part cutting, welding, cladding, drilling, and metal 3D printing."
+              },
+              {
+                "name": "PCBWay",
+                "logo": "pcbway.svg",
+                "url": "https://www.pcbway.com/",
+                "description": "PCBWay supports electronics prototyping and production with printed circuit board fabrication, assembly, and related manufacturing services."
+              },
+              {
+                "name": "Powerhaus",
+                "logo": "powerhaus.jpg",
+                "url": "https://www.powerhaus.in/MainPageFiles/index.htm",
+                "description": "PowerHaus Automotive India distributes performance automotive parts and accessories, connecting specialist brands with workshops, dealers, and retailers."
+              },
+              {
+                "name": "PC Process",
+                "logo": "pcprocess.png",
+                "url": "https://www.pcprocess.in/",
+                "description": "PC Process is one of Ashwa Racing’s technical partners, contributing expertise and resources to support the team’s engineering work."
+              },
+              {
+                "name": "Triumph Laser",
+                "logo": "triumphlaser.png",
+                "url": "https://www.justdial.com/Bangalore/Triumph-Laser-Peenya-2nd-Stage/080PXX80-XX80-180307235407-G2Q7_BZDET",
+                "description": "Triumph Laser offers laser-based cutting and manufacturing services for precision components."
+              },
+              {
+                "name": "SolidWorks",
+                "logo": "solidworks.svg",
+                "url": "https://www.solidworks.com/",
+                "description": "SOLIDWORKS provides computer-aided design and product-development tools used to model, test, and document engineering designs."
+              },
+              {
+                "name": "SVE",
+                "logo": "sve.png",
+                "url": "#",
+                "description": "SVE is one of Ashwa Racing’s technical partners, supporting the student team as it designs, builds, and develops its race car."
+              },
+              {
+                "name": "ND",
+                "logo": "nd.png",
+                "url": "#",
+                "description": "ND is one of Ashwa Racing’s technical partners, contributing to the expertise and resources behind the team’s engineering projects."
+              },
+              {
+                "name": "BTPL",
+                "logo": "btpl.png",
+                "url": "#",
+                "description": "BTPL supports Ashwa Racing as a technical partner, helping students take their engineering work from design into practice."
+              }
+            ]
+          }
       }
     }
   },
@@ -2290,7 +2719,258 @@
           "topSpeed": "120 kmph"
         },
         "achievements": [],
-        "badge": "First fully electric prototype"
+        "badge": "First fully electric prototype",
+        "sponsors":{
+          "executive": [
+            {
+              "name": "RV College of Engineering",
+              "logo": "rvce.svg",
+              "url": "https://rvce.edu.in",
+              "description": "Founded in 1963, RV College of Engineering is an autonomous institution in Bengaluru offering undergraduate, postgraduate, and doctoral programmes. Its teaching and research across engineering disciplines help prepare students to solve practical technical challenges, making it a natural partner for a student racing team."
+            },
+            {
+              "name": "Infineon Technologies",
+              "logo": "infineon.svg",
+              "url": "https://www.infineon.com",
+              "description": "Infineon develops semiconductors and system solutions for automotive electronics, power systems, and the Internet of Things. Its technologies support vehicle electrification, energy conversion, connectivity, and embedded control—fields closely connected to modern race car engineering."
+            },
+            {
+              "name": "Adani Group",
+              "logo": "adani.svg",
+              "url": "https://www.adani.com/",
+              "description": "The Adani Group operates across infrastructure, energy and utilities, transport and logistics, and other industrial sectors. Its businesses build and run large-scale systems that connect energy, materials, mobility, and commerce across India."
+            },
+            {
+              "name": "Dynamatic Technologies",
+              "logo": "dynamatics.svg",
+              "url": "https://dynamatics.com/",
+              "description": "Dynamatic Technologies designs and manufactures precision-engineered products for aerospace, hydraulics, automotive, and metallurgical applications. Its work includes high-precision structures and components used in demanding environments, where reliability and manufacturing quality matter."
+            }
+          ],
+
+          "platinum": [
+            {
+              "name": "SKF",
+              "logo": "skf.svg",
+              "url": "https://www.skf.com/in",
+              "description": "SKF develops bearings, seals, lubrication systems, and related services for automotive and industrial applications, helping improve equipment reliability and efficiency."
+            },
+            {
+              "name": "Analog Devices",
+              "logo": "analogdevices.svg",
+              "url": "https://www.analog.com/en/index.html",
+              "description": "Analog Devices builds high-performance analog, mixed-signal, and digital signal-processing technologies that connect the physical and digital worlds."
+            },
+            {
+              "name": "Sansera Engineering",
+              "logo": "sansera.jpg",
+              "url": "https://sansera.in/",
+              "description": "Sansera engineers and manufactures precision-forged and machined components for automotive, aerospace, defence, and other industrial sectors."
+            },
+            {
+              "name": "VRL Logistics",
+              "logo": "vrl.svg",
+              "url": "https://vrlgroup.in/vrl_group_home.aspx",
+              "description": "VRL Logistics provides surface transport and parcel services through a nationwide network, serving businesses and communities across India."
+            },
+            {
+              "name": "Pegasys Systems",
+              "logo": "pegasyssystemspvtltd.png",
+              "url": "https://pegasyssystems.com/",
+              "description": "Pegasys Systems manufactures special-purpose machinery, including shaft-straightening, crack-detection, testing, inspection, and assembly systems."
+            },
+            {
+              "name": "Motul",
+              "logo": "motul.svg",
+              "url": "https://www.motul.com/en-IN",
+              "description": "Motul develops high-performance lubricants and fluids for road and track, with a long-standing presence in motorsport and industrial lubrication."
+            },
+            {
+              "name": "LAPP",
+              "logo": "lapp.svg",
+              "url": "https://www.lapp.com/en_US/us/",
+              "description": "LAPP provides cable, connectivity, and automation solutions designed for demanding industrial environments and applications."
+            },
+            {
+              "name": "Henkel",
+              "logo": "henkel.svg",
+              "url": "https://www.henkel.in/",
+              "description": "Henkel Adhesive Technologies develops adhesives, sealants, and functional coatings for manufacturing and mobility applications."
+            }
+          ],
+
+          "gold": [
+            {
+              "name": "Delhivery",
+              "logo": "delhivery.svg",
+              "url": "https://www.delhivery.com",
+              "description": "Delhivery provides technology-enabled logistics and supply-chain services, connecting businesses with customers across India."
+            }
+          ],
+
+          "silver": [
+            {
+              "name": "Fastolex",
+              "logo": "fastolex.png",
+              "url": "https://www.tatanexarc.com/company/fastolex-products-utn3938fas42bno/",
+              "description": "Fastolex Products supplies industrial fasteners, welding accessories, cable ties, drill bits, and related workshop essentials."
+            },
+            {
+              "name": "Speedworks",
+              "logo": "speedworks.png",
+              "url": "https://www.speedworks.cc/",
+              "description": "Speedworks is a Bengaluru-based automotive performance and tuning business serving drivers and enthusiasts."
+            },
+            {
+              "name": "Progressive Engineers",
+              "logo": "progressive-engineers.png",
+              "url": "https://www.progressiveengineers.co.in/",
+              "description": "Progressive Engineers provides engineering products and solutions for industrial automation, machinery, and electronic applications."
+            }
+          ],
+
+          "technical": [
+            {
+              "name": "Uniflex",
+              "logo": "uniflex.svg",
+              "url": "https://myuniflex.com/",
+              "description": "UNIFLEX manufactures hose and tube assemblies, fuel-injection pipes, fittings, adapters, and precision components for automotive, marine, and industrial applications."
+            },
+            {
+              "name": "Royal Brothers",
+              "logo": "royalbrothers.svg",
+              "url": "https://www.royalbrothers.com/bangalore/bike-rentals",
+              "description": "Royal Brothers connects riders with two-wheeler rentals, making motorcycles and scooters available for local trips and longer journeys."
+            },
+            {
+              "name": "Barrel Exhaust",
+              "logo": "barrelexhaust.webp",
+              "url": "https://www.barrelexhaust.com/",
+              "description": "Barrel Exhaust builds and supplies exhaust systems and components for automotive and motorsport applications."
+            },
+            {
+              "name": "BMC Air Filter",
+              "logo": "bmcairfilter.png",
+              "url": "https://www.bmcairfilters.com/en",
+              "description": "BMC develops air filtration products for cars, motorcycles, and motorsport, including high-performance air filters and intake systems."
+            },
+            {
+              "name": "Bender",
+              "logo": "bender.svg",
+              "url": "https://www.bender-in.com/",
+              "description": "Bender develops electrical safety products, including insulation monitoring and ground-fault detection systems for industrial and mobile power applications."
+            },
+            {
+              "name": "Elcoats",
+              "logo": "elcoats.png",
+              "url": "https://elcoats.com/",
+              "description": "Elcoats & Allied Industries provides aluminium anodizing, hard anodizing, chromatising, and electroless nickel finishing for industrial components."
+            },
+            {
+              "name": "Mercedes-Benz",
+              "logo": "mercedes.png",
+              "url": "https://www.akshayamotors.mercedes-benz.co.in/passengercars/about-us.html",
+              "description": "Mercedes-Benz develops passenger vehicles and mobility technologies, bringing a long engineering legacy in vehicle design, safety, and performance."
+            },
+            {
+              "name": "Endless Customs",
+              "logo": "endlesscustoms.png",
+              "url": "https://www.instagram.com/endlesscustomsblr/?hl=en",
+              "description": "Endless Customs is a Bengaluru automotive customization workshop working with vehicle styling and bespoke modifications."
+            },
+            {
+              "name": "Ansys",
+              "logo": "ansys.svg",
+              "url": "https://www.ansys.com/en-in",
+              "description": "Ansys simulation software helps engineers model how products and systems behave under real-world operating conditions before they are built."
+            },
+            {
+              "name": "ICP India",
+              "logo": "icp.jpg",
+              "url": "http://www.icp-india.com/",
+              "description": "ICP India is a Bengaluru-based manufacturer of composite products and engineering materials used in industrial applications."
+            },
+            {
+              "name": "Impulse Power",
+              "logo": "impulsepower.jpg",
+              "url": "https://impulse-power.com/",
+              "description": "Impulse Power supplies lithium iron phosphate batteries designed for dependable starting power in motorcycles and other demanding applications."
+            },
+            {
+              "name": "Motousher",
+              "logo": "motousher.png",
+              "url": "https://www.motousher.com/",
+              "description": "Motousher supplies motorcycle parts, maintenance consumables, riding accessories, and components for adventure bikes."
+            },
+            {
+              "name": "Lion Circuits",
+              "logo": "lioncircuits.svg",
+              "url": "https://www.lioncircuits.com/",
+              "description": "Lion Circuits provides electronics manufacturing services, including printed circuit board fabrication and assembly for product teams."
+            },
+            {
+              "name": "Pankaj",
+              "logo": "pankaj.png",
+              "url": "https://pankaj.com/",
+              "description": "Pankaj Potentiometers manufactures precision potentiometers and position-sensing devices for automation, aerospace, instrumentation, and other engineering applications."
+            },
+            {
+              "name": "Magod Laser",
+              "logo": "magodlaser.png",
+              "url": "https://www.magodlaser.in/",
+              "description": "Magod Laser provides laser-based manufacturing services including sheet, tube, and 3D-part cutting, welding, cladding, drilling, and metal 3D printing."
+            },
+            {
+              "name": "PCBWay",
+              "logo": "pcbway.svg",
+              "url": "https://www.pcbway.com/",
+              "description": "PCBWay supports electronics prototyping and production with printed circuit board fabrication, assembly, and related manufacturing services."
+            },
+            {
+              "name": "Powerhaus",
+              "logo": "powerhaus.jpg",
+              "url": "https://www.powerhaus.in/MainPageFiles/index.htm",
+              "description": "PowerHaus Automotive India distributes performance automotive parts and accessories, connecting specialist brands with workshops, dealers, and retailers."
+            },
+            {
+              "name": "PC Process",
+              "logo": "pcprocess.png",
+              "url": "https://www.pcprocess.in/",
+              "description": "PC Process is one of Ashwa Racing’s technical partners, contributing expertise and resources to support the team’s engineering work."
+            },
+            {
+              "name": "Triumph Laser",
+              "logo": "triumphlaser.png",
+              "url": "https://www.justdial.com/Bangalore/Triumph-Laser-Peenya-2nd-Stage/080PXX80-XX80-180307235407-G2Q7_BZDET",
+              "description": "Triumph Laser offers laser-based cutting and manufacturing services for precision components."
+            },
+            {
+              "name": "SolidWorks",
+              "logo": "solidworks.svg",
+              "url": "https://www.solidworks.com/",
+              "description": "SOLIDWORKS provides computer-aided design and product-development tools used to model, test, and document engineering designs."
+            },
+            {
+              "name": "SVE",
+              "logo": "sve.png",
+              "url": "#",
+              "description": "SVE is one of Ashwa Racing’s technical partners, supporting the student team as it designs, builds, and develops its race car."
+            },
+            {
+              "name": "ND",
+              "logo": "nd.png",
+              "url": "#",
+              "description": "ND is one of Ashwa Racing’s technical partners, contributing to the expertise and resources behind the team’s engineering projects."
+            },
+            {
+              "name": "BTPL",
+              "logo": "btpl.png",
+              "url": "#",
+              "description": "BTPL supports Ashwa Racing as a technical partner, helping students take their engineering work from design into practice."
+            }
+          ]
+        }
+
       }
     }
   },

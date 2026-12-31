@@ -43,33 +43,33 @@ out for projects that only have a still image.
 ## Add sponsors
 
 Add sponsors inside the matching prototype's year object in `projects.json`.
-Each prototype/year owns a separate `sponsors` array. Give each sponsor a
-`tier` to group it under a tier heading on that prototype's card. Tier names
-are up to you and appear in the order they first occur in the array. Sponsors
-without a tier are shown under `Partners`.
+Each prototype/year owns a `sponsors` object. Use the same tier keys as the
+main sponsors data (`executive`, `platinum`, `gold`, `silver`, `technical`).
+Each tier contains an array of sponsor objects with a `name`, R2 logo filename,
+and optional `url`.
 
 ```json
 "2026": {
   "images": ["/images/prototypes/RZ-XX6-C/1.jpg"],
   "changes": ["RZ-XX6-C — 19th combustion prototype"],
   "desc": "Prototype details...",
-  "sponsors": [
-    {
-      "tier": "Title Partner",
-      "name": "Example Engineering",
-      "logo": "/assets/images/sponsors/example.svg",
-      "url": "https://example.com"
-    },
-    {
-      "tier": "Technical Partners",
-      "name": "Example Components",
-      "logo": "/assets/images/sponsors/components.svg"
-    }
-  ]
+  "sponsors": {
+    "executive": [
+      {
+        "name": "Example Engineering",
+        "logo": "infineon.svg",
+        "url": "https://example.com"
+      }
+    ],
+    "technical": [
+      {
+        "name": "Example Components",
+        "logo": "skf.svg"
+      }
+    ]
+  }
 }
 ```
 
-`name` is required. `logo` and `url` are optional. For logos in the shared R2
-sponsor bucket, use the filename from `assets/data/sponsors.json` (for example
-`infineon.svg`); the prototype page builds the same optimized R2 URL as the
-main sponsors page. A full HTTPS URL or a site-relative path also works.
+Use the actual partner names and filenames from `assets/data/sponsors.json`.
+The prototype page builds the same optimized R2 URL as the main sponsors page.
