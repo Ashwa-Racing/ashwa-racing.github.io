@@ -494,6 +494,193 @@
             "MOTEC M800 reprogrammable ECU",
             "Custom light-interactive dash"
           ]
+        },
+        "sponsors":{
+          "executive" : [
+            {
+              "name": "Ansys",
+              "logo": "ansys.svg",
+              "url": "https://ansys.synopsys.com/en-in"
+            },
+            {
+              "name": "Sun Microsystems",
+              "logo": "sun.webp",
+              "url": "https://www.oracle.com/us/sun/index.htm"
+            },
+            {
+              "name": "Bosch",
+              "logo": "bosch.webp",
+              "url": "https://www.bosch.com/"
+            }
+          ],
+          "platinum" : [
+            {
+              "name": "RV College of Engineering",
+              "logo": "rvce.svg",
+              "url": "https://rvce.edu.in"
+            },
+            {
+              "name": "Prabha Automotive Engineers",
+              "logo": "prabha.png",
+              "url": "https://www.prabhaengineers.com/"
+            },
+            {
+              "name": "Bharat Petroleum",
+              "logo": "bp.webp",
+              "url": "https://www.bharatpetroleum.in/"
+            }
+          ],
+            "gold" : [
+            {
+              "name": "ZF Group",
+              "logo": "zf.svg",
+              "url": "https://www.zf.com/mobile/en/homepage/homepage.html"
+            },
+            {
+              "name": "EFD Induction",
+              "logo": "efd.webp",
+              "url": "https://www.enrx.com/en/efd-induction"
+            },
+            {
+              "name": "Guhring",
+              "logo": "guhring.png",
+              "url": "https://www.guhring.com/"
+            },
+            {
+              "name": "Sansera Engineering",
+              "logo": "sansera.jpg",
+              "url": "https://sansera.in/"
+            },
+            {
+              "name": "Magod Laser",
+              "logo": "magodlaser.png",
+              "url": "https://www.magodlaser.in/"
+            },
+            {
+              "name": "Makino",
+              "logo": "makino.webp",
+              "url": "https://www.makino.com/"
+            },
+            {
+              "name": "Essar Steel",
+              "logo": "essar.jpg",
+              "url": "https://www.essar.com/"
+            },
+            {
+              "name": "Magna Internationl",
+              "logo": "magna.webp",
+              "url": "https://www.magna.com/"
+            },
+            {
+              "name": "Star Cement",
+              "logo": "star_cement.webp",
+              "url": "https://www.starcement.co.in/"
+            },
+            {
+              "name": "Lufthansa",
+              "logo": "lufthansa.webp",
+              "url": "https://www.lufthansa.com/"
+            }
+            ],
+            "silver" : [
+            {
+              "name": "Shineyu Engineering",
+              "logo": "shineyu.webp",
+              "url": "https://shineyuenggtech.com/"
+            },
+            {
+              "name": "Cauvery Ford",
+              "logo": "cauvery_ford.jpg",
+              "url": "https://www.cauveryford.com/"
+            },
+            {
+              "name": "Advaith Hyundai",
+              "logo": "advaith_hyundai.jpg",
+              "url": "https://www.advaithhyundai.com/"
+            },
+            {
+              "name": "Powertek",
+              "logo": "powertek.png",
+              "url": "https://www.powertekindia.com/"
+            },
+            {
+              "name": "Ace Manufacturing Systems",
+              "logo": "ams.webp",
+              "url": "https://www.acemicromatic.net/"
+            }
+            ],
+            "technical" : [
+            {
+              "name": "BBS Motorsport",
+              "logo": "bbs.png",
+              "url": "https://www.bbs-motorsport.com/en/home/"
+            },
+            {
+              "name": "Stumpp Schuele & Somappa Springs",
+              "logo": "sss_springs.png",
+              "url": "https://www.ssssprings.com/"
+            },
+            {
+              "name": "Loctite",
+              "logo": "loctite.webp",
+              "url": "https://www.henkel.in/brands-and-businesses/loctite-657594"
+            },
+            {
+              "name": "Timken Company",
+              "logo": "timken.webp",
+              "url": "https://www.timken.com/"
+            },
+            {
+              "name": "Festo",
+              "logo": "festo.webp",
+              "url": "https://www.festo.com/in/en"
+            },
+            {
+              "name": "Dana Incorporated",
+              "logo": "dana.png",
+              "url": "https://www.dana.com/"
+            },
+            {
+              "name": "SolidWorks",
+              "logo": "solidworks.svg",
+              "url": "https://www.solidworks.com/"
+            },
+            {
+              "name": "Ricardo",
+              "logo": "ricardo.svg",
+              "url": "https://www.ricardo.com/"
+            },
+            {
+              "name": "AHK Indien",
+              "logo": "ahk_indien.png",
+              "url": "https://indien.ahk.de/"
+            },
+            {
+              "name": "Innovent Engineering",
+              "logo": "innovent_engg.png",
+              "url": "https://www.innoventengg.com/"
+            },
+            {
+              "name": "Print Xpres",
+              "logo": "print_xpress.png",
+              "url": "https://www.printxpress.shop/"
+            },
+            {
+              "name": "Methods Automotive",
+              "logo": "methods.png",
+              "url": "https://www.methods.co.in/"
+            },
+            {
+              "name": "Garrett",
+              "logo": "garrett.webp",
+              "url": "https://www.garrettmotion.com/"
+            },
+            {
+              "name": "Autocar",
+              "logo": "autocar.png",
+              "url": "https://www.autocarindia.com/"
+            }
+            ]
         }
       },
       "2008": {
@@ -572,6 +759,183 @@
             "MOTEC M800 reprogrammable ECU",
             "Custom light-interactive dash"
           ]
+        },
+        "sponsors":{
+          "executive" : [
+            {
+              "name": "Ansys",
+              "logo": "ansys.svg",
+              "url": "https://ansys.synopsys.com/en-in"
+            },
+            {
+              "name": "Continental",
+              "logo": "continental.webp",
+              "url": "https://www.continental.com/en/"
+            },
+            {
+              "name": "Bosch",
+              "logo": "bosch.webp",
+              "url": "https://www.bosch.com/"
+            }
+          ],
+          "platinum" : [
+            {
+              "name": "RV College of Engineering",
+              "logo": "rvce.svg",
+              "url": "https://rvce.edu.in"
+            },
+            {
+              "name": "Prabha Automotive Engineers",
+              "logo": "prabha.png",
+              "url": "https://www.prabhaengineers.com/"
+            },
+            {
+              "name": "Bharat Petroleum",
+              "logo": "bp.webp",
+              "url": "https://www.bharatpetroleum.in/"
+            }
+          ],
+            "gold" : [
+            {
+              "name": "ZF Group",
+              "logo": "zf.svg",
+              "url": "https://www.zf.com/mobile/en/homepage/homepage.html"
+            },
+            {
+              "name": "EFD Induction",
+              "logo": "efd.webp",
+              "url": "https://www.enrx.com/en/efd-induction"
+            },
+            {
+              "name": "Guhring",
+              "logo": "guhring.png",
+              "url": "https://www.guhring.com/"
+            },
+            {
+              "name": "Sansera Engineering",
+              "logo": "sansera.jpg",
+              "url": "https://sansera.in/"
+            },
+            {
+              "name": "Magod Laser",
+              "logo": "magodlaser.png",
+              "url": "https://www.magodlaser.in/"
+            },
+            {
+              "name": "Makino",
+              "logo": "makino.webp",
+              "url": "https://www.makino.com/"
+            },
+            {
+              "name": "United Breweries Group",
+              "logo": "ub.webp",
+              "url": "https://www.unitedbreweries.com/"
+            },
+            {
+              "name": "Magna Internationl",
+              "logo": "magna.webp",
+              "url": "https://www.magna.com/"
+            }
+            ],
+            "silver" : [
+            {
+              "name": "Shineyu Engineering",
+              "logo": "shineyu.webp",
+              "url": "https://shineyuenggtech.com/"
+            },
+            {
+              "name": "Cauvery Ford",
+              "logo": "cauvery_ford.jpg",
+              "url": "https://www.cauveryford.com/"
+            },
+            {
+              "name": "Advaith Hyundai",
+              "logo": "advaith_hyundai.jpg",
+              "url": "https://www.advaithhyundai.com/"
+            },
+            {
+              "name": "Amaron",
+              "logo": "amaron.png",
+              "url": "https://www.amaron.com/"
+            },
+            {
+              "name": "Ace Manufacturing Systems",
+              "logo": "ams.webp",
+              "url": "https://www.acemicromatic.net/"
+            }
+            ],
+            "technical" : [
+            {
+              "name": "BBS Motorsport",
+              "logo": "bbs.png",
+              "url": "https://www.bbs-motorsport.com/en/home/"
+            },
+            {
+              "name": "Stumpp Schuele & Somappa Springs",
+              "logo": "sss_springs.png",
+              "url": "https://www.ssssprings.com/"
+            },
+            {
+              "name": "Loctite",
+              "logo": "loctite.webp",
+              "url": "https://www.henkel.in/brands-and-businesses/loctite-657594"
+            },
+            {
+              "name": "Timken Company",
+              "logo": "timken.webp",
+              "url": "https://www.timken.com/"
+            },
+            {
+              "name": "Festo",
+              "logo": "festo.webp",
+              "url": "https://www.festo.com/in/en"
+            },
+            {
+              "name": "Dana Incorporated",
+              "logo": "dana.png",
+              "url": "https://www.dana.com/"
+            },
+            {
+              "name": "SolidWorks",
+              "logo": "solidworks.svg",
+              "url": "https://www.solidworks.com/"
+            },
+            {
+              "name": "Ricardo",
+              "logo": "ricardo.svg",
+              "url": "https://www.ricardo.com/"
+            },
+            {
+              "name": "AHK Indien",
+              "logo": "ahk_indien.png",
+              "url": "https://indien.ahk.de/"
+            },
+            {
+              "name": "Innovent Engineering",
+              "logo": "innovent_engg.png",
+              "url": "https://www.innoventengg.com/"
+            },
+            {
+              "name": "Print Xpres",
+              "logo": "print_xpress.png",
+              "url": "https://www.printxpress.shop/"
+            },
+            {
+              "name": "Faro Technolgoies",
+              "logo": "faro.png",
+              "url": "https://www.faro.com/"
+            },
+            {
+              "name": "Confederation of Indian Industry",
+              "logo": "cii.webp",
+              "url": "https://www.cii.in/"
+            },
+            {
+              "name": "Stratasys",
+              "logo": "stratasys.png",
+              "url": "https://www.stratasys.com/en/"
+            }
+            ]
         }
       },
       "2009": {
@@ -649,6 +1013,148 @@
             "MOTEC M800 reprogrammable ECU",
             "Custom light-interactive dash"
           ]
+        },
+        "sponsors":{
+          "executive" : [
+            {
+              "name": "Ansys",
+              "logo": "ansys.svg",
+              "url": "https://ansys.synopsys.com/en-in"
+            },
+            {
+              "name": "Continental",
+              "logo": "continental.webp",
+              "url": "https://www.continental.com/en/"
+            },
+            {
+              "name": "Bosch",
+              "logo": "bosch.webp",
+              "url": "https://www.bosch.com/"
+            },
+            {
+              "name": "Sun Microsystems",
+              "logo": "sun.webp",
+              "url": "https://www.oracle.com/us/sun/index.htm"
+            }
+          ],
+          "platinum" : [
+            {
+              "name": "RV College of Engineering",
+              "logo": "rvce.svg",
+              "url": "https://rvce.edu.in"
+            },
+            {
+              "name": "Prabha Automotive Engineers",
+              "logo": "prabha.png",
+              "url": "https://www.prabhaengineers.com/"
+            }
+          ],
+            "gold" : [
+            {
+              "name": "ZF Group",
+              "logo": "zf.svg",
+              "url": "https://www.zf.com/mobile/en/homepage/homepage.html"
+            },
+            {
+              "name": "EFD Induction",
+              "logo": "efd.webp",
+              "url": "https://www.enrx.com/en/efd-induction"
+            },
+            {
+              "name": "Guhring",
+              "logo": "guhring.png",
+              "url": "https://www.guhring.com/"
+            },
+            {
+              "name": "Sansera Engineering",
+              "logo": "sansera.jpg",
+              "url": "https://sansera.in/"
+            },
+            {
+              "name": "Magod Laser",
+              "logo": "magodlaser.png",
+              "url": "https://www.magodlaser.in/"
+            },
+            {
+              "name": "Makino",
+              "logo": "makino.webp",
+              "url": "https://www.makino.com/"
+            }
+            ],
+            "silver" : [
+            {
+              "name": "Cauvery Ford",
+              "logo": "cauvery_ford.jpg",
+              "url": "https://www.cauveryford.com/"
+            },
+            {
+              "name": "Advaith Hyundai",
+              "logo": "advaith_hyundai.jpg",
+              "url": "https://www.advaithhyundai.com/"
+            }
+            ],
+            "technical" : [
+            {
+              "name": "BBS Motorsport",
+              "logo": "bbs.png",
+              "url": "https://www.bbs-motorsport.com/en/home/"
+            },
+            {
+              "name": "Stumpp Schuele & Somappa Springs",
+              "logo": "sss_springs.png",
+              "url": "https://www.ssssprings.com/"
+            },
+            {
+              "name": "Loctite",
+              "logo": "loctite.webp",
+              "url": "https://www.henkel.in/brands-and-businesses/loctite-657594"
+            },
+            {
+              "name": "Timken Company",
+              "logo": "timken.webp",
+              "url": "https://www.timken.com/"
+            },
+            {
+              "name": "Festo",
+              "logo": "festo.webp",
+              "url": "https://www.festo.com/in/en"
+            },
+            {
+              "name": "Dana Incorporated",
+              "logo": "dana.png",
+              "url": "https://www.dana.com/"
+            },
+            {
+              "name": "SolidWorks",
+              "logo": "solidworks.svg",
+              "url": "https://www.solidworks.com/"
+            },
+            {
+              "name": "Ricardo",
+              "logo": "ricardo.svg",
+              "url": "https://www.ricardo.com/"
+            },
+            {
+              "name": "AHK Indien",
+              "logo": "ahk_indien.png",
+              "url": "https://indien.ahk.de/"
+            },
+            {
+              "name": "Innovent Engineering",
+              "logo": "innovent_engg.png",
+              "url": "https://www.innoventengg.com/"
+            },
+            {
+              "name": "Print Xpres",
+              "logo": "print_xpress.png",
+              "url": "https://www.printxpress.shop/"
+            },
+            {
+              "name": "Faro Technolgoies",
+              "logo": "faro.png",
+              "url": "https://www.faro.com/"
+            }
+            ]
         }
       },
       "2010": {
@@ -737,6 +1243,173 @@
           "Driver apparel": [
             "SFI-approved G-FORCE suit, arm restraints, shoes and helmet"
           ]
+        },
+        "sponsors":{
+          "executive" : [
+            {
+              "name": "Ansys",
+              "logo": "ansys.svg",
+              "url": "https://ansys.synopsys.com/en-in"
+            },
+            {
+              "name": "Continental",
+              "logo": "continental.webp",
+              "url": "https://www.continental.com/en/"
+            },
+            {
+              "name": "Bosch",
+              "logo": "bosch.webp",
+              "url": "https://www.bosch.com/"
+            }
+          ],
+          "platinum" : [
+            {
+              "name": "RV College of Engineering",
+              "logo": "rvce.svg",
+              "url": "https://rvce.edu.in"
+            },
+            {
+              "name": "Prabha Automotive Engineers",
+              "logo": "prabha.png",
+              "url": "https://www.prabhaengineers.com/"
+            },
+            {
+              "name": "Bharat Petroleum",
+              "logo": "bp.webp",
+              "url": "https://www.bharatpetroleum.in/"
+            }
+          ],
+            "gold" : [
+            {
+              "name": "ZF Group",
+              "logo": "zf.svg",
+              "url": "https://www.zf.com/mobile/en/homepage/homepage.html"
+            },
+            {
+              "name": "EFD Induction",
+              "logo": "efd.webp",
+              "url": "https://www.enrx.com/en/efd-induction"
+            },
+            {
+              "name": "Guhring",
+              "logo": "guhring.png",
+              "url": "https://www.guhring.com/"
+            },
+            {
+              "name": "Sansera Engineering",
+              "logo": "sansera.jpg",
+              "url": "https://sansera.in/"
+            },
+            {
+              "name": "Magod Laser",
+              "logo": "magodlaser.png",
+              "url": "https://www.magodlaser.in/"
+            },
+            {
+              "name": "Schaeffler",
+              "logo": "schaeffler.webp",
+              "url": "https://www.schaeffler.com/en/"
+            },
+            {
+              "name": "Makino",
+              "logo": "makino.webp",
+              "url": "https://www.makino.com/"
+            },
+            {
+              "name": "Magna Internationl",
+              "logo": "magna.webp",
+              "url": "https://www.magna.com/"
+            }
+            ],
+            "silver" : [
+            {
+              "name": "Cauvery Ford",
+              "logo": "cauvery_ford.jpg",
+              "url": "https://www.cauveryford.com/"
+            },
+            {
+              "name": "Advaith Hyundai",
+              "logo": "advaith_hyundai.jpg",
+              "url": "https://www.advaithhyundai.com/"
+            }
+            ],
+            "technical" : [
+            {
+              "name": "Stumpp Schuele & Somappa Springs",
+              "logo": "sss_springs.png",
+              "url": "https://www.ssssprings.com/"
+            },
+            {
+              "name": "Loctite",
+              "logo": "loctite.webp",
+              "url": "https://www.henkel.in/brands-and-businesses/loctite-657594"
+            },
+            {
+              "name": "Festo",
+              "logo": "festo.webp",
+              "url": "https://www.festo.com/in/en"
+            },
+            {
+              "name": "Dana Incorporated",
+              "logo": "dana.png",
+              "url": "https://www.dana.com/"
+            },
+            {
+              "name": "SolidWorks",
+              "logo": "solidworks.svg",
+              "url": "https://www.solidworks.com/"
+            },
+            {
+              "name": "Ricardo",
+              "logo": "ricardo.svg",
+              "url": "https://www.ricardo.com/"
+            },
+            {
+              "name": "Meritor",
+              "logo": "meritor.png",
+              "url": "https://www.cummins.com/en-in/components/drivetrain-systems"
+            },
+            {
+              "name": "Tyco Electronics Connectivity",
+              "logo": "te.webp",
+              "url": "https://www.te.com/en/home.html"
+            },
+            {
+              "name": "AHK Indien",
+              "logo": "ahk_indien.png",
+              "url": "https://indien.ahk.de/"
+            },
+            {
+              "name": "Innovent Engineering",
+              "logo": "innovent_engg.png",
+              "url": "https://www.innoventengg.com/"
+            },
+            {
+              "name": "Sidhi Vinayaka Fab",
+              "logo": "sve.png",
+              "url": "https://sidhivinayakafab.com/"
+            },
+            {
+              "name": "Karnataka State Co-Operative Apex Bank ",
+              "logo": "apex.png",
+              "url": "https://karnatakaapex.bank.in/new/"
+            },
+            {
+              "name": "Devilog Systems (India)",
+              "logo": "dsi.png",
+              "url": "https://karnatakaapex.bank.in/new/"
+            },
+            {
+              "name": "Texport Industries",
+              "logo": "texport.png",
+              "url": "http://www.texport.com/"
+            },
+            {
+              "name": "Pioneer Investcorp",
+              "logo": "pinc.png",
+              "url": "https://pinc.co.in/"
+            }
+            ]
         }
       },
       "2011": {
@@ -825,6 +1498,173 @@
             "Detailed specifications list power as 75 HP (general specifications list 70 HP)",
             "Detailed specifications list fuel economy as 7.5 km/L (general specifications list 7 km/L)"
           ]
+        },
+        "sponsors":{
+          "executive" : [
+            {
+              "name": "Ansys",
+              "logo": "ansys.svg",
+              "url": "https://ansys.synopsys.com/en-in"
+            },
+            {
+              "name": "Continental",
+              "logo": "continental.webp",
+              "url": "https://www.continental.com/en/"
+            },
+            {
+              "name": "Bosch",
+              "logo": "bosch.webp",
+              "url": "https://www.bosch.com/"
+            }
+          ],
+          "platinum" : [
+            {
+              "name": "RV College of Engineering",
+              "logo": "rvce.svg",
+              "url": "https://rvce.edu.in"
+            },
+            {
+              "name": "Prabha Automotive Engineers",
+              "logo": "prabha.png",
+              "url": "https://www.prabhaengineers.com/"
+            },
+            {
+              "name": "Bharat Petroleum",
+              "logo": "bp.webp",
+              "url": "https://www.bharatpetroleum.in/"
+            }
+          ],
+            "gold" : [
+            {
+              "name": "ZF Group",
+              "logo": "zf.svg",
+              "url": "https://www.zf.com/mobile/en/homepage/homepage.html"
+            },
+            {
+              "name": "EFD Induction",
+              "logo": "efd.webp",
+              "url": "https://www.enrx.com/en/efd-induction"
+            },
+            {
+              "name": "Guhring",
+              "logo": "guhring.png",
+              "url": "https://www.guhring.com/"
+            },
+            {
+              "name": "Sansera Engineering",
+              "logo": "sansera.jpg",
+              "url": "https://sansera.in/"
+            },
+            {
+              "name": "Magod Laser",
+              "logo": "magodlaser.png",
+              "url": "https://www.magodlaser.in/"
+            },
+            {
+              "name": "Schaeffler",
+              "logo": "schaeffler.webp",
+              "url": "https://www.schaeffler.com/en/"
+            },
+            {
+              "name": "Makino",
+              "logo": "makino.webp",
+              "url": "https://www.makino.com/"
+            },
+            {
+              "name": "Magna Internationl",
+              "logo": "magna.webp",
+              "url": "https://www.magna.com/"
+            }
+            ],
+            "silver" : [
+            {
+              "name": "Cauvery Ford",
+              "logo": "cauvery_ford.jpg",
+              "url": "https://www.cauveryford.com/"
+            },
+            {
+              "name": "Advaith Hyundai",
+              "logo": "advaith_hyundai.jpg",
+              "url": "https://www.advaithhyundai.com/"
+            }
+            ],
+            "technical" : [
+            {
+              "name": "Stumpp Schuele & Somappa Springs",
+              "logo": "sss_springs.png",
+              "url": "https://www.ssssprings.com/"
+            },
+            {
+              "name": "Loctite",
+              "logo": "loctite.webp",
+              "url": "https://www.henkel.in/brands-and-businesses/loctite-657594"
+            },
+            {
+              "name": "Festo",
+              "logo": "festo.webp",
+              "url": "https://www.festo.com/in/en"
+            },
+            {
+              "name": "Dana Incorporated",
+              "logo": "dana.png",
+              "url": "https://www.dana.com/"
+            },
+            {
+              "name": "SolidWorks",
+              "logo": "solidworks.svg",
+              "url": "https://www.solidworks.com/"
+            },
+            {
+              "name": "Ricardo",
+              "logo": "ricardo.svg",
+              "url": "https://www.ricardo.com/"
+            },
+            {
+              "name": "Meritor",
+              "logo": "meritor.png",
+              "url": "https://www.cummins.com/en-in/components/drivetrain-systems"
+            },
+            {
+              "name": "Tyco Electronics Connectivity",
+              "logo": "te.webp",
+              "url": "https://www.te.com/en/home.html"
+            },
+            {
+              "name": "AHK Indien",
+              "logo": "ahk_indien.png",
+              "url": "https://indien.ahk.de/"
+            },
+            {
+              "name": "Innovent Engineering",
+              "logo": "innovent_engg.png",
+              "url": "https://www.innoventengg.com/"
+            },
+            {
+              "name": "Sidhi Vinayaka Fab",
+              "logo": "sve.png",
+              "url": "https://sidhivinayakafab.com/"
+            },
+            {
+              "name": "Karnataka State Co-Operative Apex Bank ",
+              "logo": "apex.png",
+              "url": "https://karnatakaapex.bank.in/new/"
+            },
+            {
+              "name": "Devilog Systems (India)",
+              "logo": "dsi.png",
+              "url": "https://karnatakaapex.bank.in/new/"
+            },
+            {
+              "name": "Texport Industries",
+              "logo": "texport.png",
+              "url": "http://www.texport.com/"
+            },
+            {
+              "name": "Pioneer Investcorp",
+              "logo": "pinc.png",
+              "url": "https://pinc.co.in/"
+            }
+            ]
         }
       },
       "2012": {
@@ -920,7 +1760,184 @@
             "event": "Formula Student Italy 2012 - Technical inspection",
             "result": "17 minutes (fastest at the event)"
           }
-        ]
+        ],
+        "sponsors":{
+          "executive" : [
+            {
+              "name": "Ansys",
+              "logo": "ansys.svg",
+              "url": "https://ansys.synopsys.com/en-in"
+            },
+            {
+              "name": "Continental",
+              "logo": "continental.webp",
+              "url": "https://www.continental.com/en/"
+            },
+            {
+              "name": "Bosch",
+              "logo": "bosch.webp",
+              "url": "https://www.bosch.com/"
+            },
+            {
+              "name": "Kennametal",
+              "logo": "kennametal.webp",
+              "url": "https://www.kennametal.com/in/en/home.html"
+            }
+          ],
+          "platinum" : [
+            {
+              "name": "RV College of Engineering",
+              "logo": "rvce.svg",
+              "url": "https://rvce.edu.in"
+            },
+            {
+              "name": "Prabha Automotive Engineers",
+              "logo": "prabha.png",
+              "url": "https://www.prabhaengineers.com/"
+            },
+            {
+              "name": "Bharat Petroleum",
+              "logo": "bp.webp",
+              "url": "https://www.bharatpetroleum.in/"
+            }
+          ],
+            "gold" : [
+            {
+              "name": "ZF Group",
+              "logo": "zf.svg",
+              "url": "https://www.zf.com/mobile/en/homepage/homepage.html"
+            },
+            {
+              "name": "EFD Induction",
+              "logo": "efd.webp",
+              "url": "https://www.enrx.com/en/efd-induction"
+            },
+            {
+              "name": "Guhring",
+              "logo": "guhring.png",
+              "url": "https://www.guhring.com/"
+            },
+            {
+              "name": "Sansera Engineering",
+              "logo": "sansera.jpg",
+              "url": "https://sansera.in/"
+            },
+            {
+              "name": "Magod Laser",
+              "logo": "magodlaser.png",
+              "url": "https://www.magodlaser.in/"
+            },
+            {
+              "name": "Schaeffler",
+              "logo": "schaeffler.webp",
+              "url": "https://www.schaeffler.com/en/"
+            },
+            {
+              "name": "Makino",
+              "logo": "makino.webp",
+              "url": "https://www.makino.com/"
+            },
+            {
+              "name": "Magna Internationl",
+              "logo": "magna.webp",
+              "url": "https://www.magna.com/"
+            }
+            ],
+            "silver" : [
+            {
+              "name": "Cauvery Ford",
+              "logo": "cauvery_ford.jpg",
+              "url": "https://www.cauveryford.com/"
+            },
+            {
+              "name": "Advaith Hyundai",
+              "logo": "advaith_hyundai.jpg",
+              "url": "https://www.advaithhyundai.com/"
+            },
+            {
+              "name": "Komet Tools",
+              "logo": "komet.png",
+              "url": "https://cuttingtools.ceratizit.com/de/de.html"
+            }
+            ],
+            "technical" : [
+            {
+              "name": "Stumpp Schuele & Somappa Springs",
+              "logo": "sss_springs.png",
+              "url": "https://www.ssssprings.com/"
+            },
+            {
+              "name": "Loctite",
+              "logo": "loctite.webp",
+              "url": "https://www.henkel.in/brands-and-businesses/loctite-657594"
+            },
+            {
+              "name": "Festo",
+              "logo": "festo.webp",
+              "url": "https://www.festo.com/in/en"
+            },
+            {
+              "name": "Dana Incorporated",
+              "logo": "dana.png",
+              "url": "https://www.dana.com/"
+            },
+            {
+              "name": "SolidWorks",
+              "logo": "solidworks.svg",
+              "url": "https://www.solidworks.com/"
+            },
+            {
+              "name": "Ricardo",
+              "logo": "ricardo.svg",
+              "url": "https://www.ricardo.com/"
+            },
+            {
+              "name": "Meritor",
+              "logo": "meritor.png",
+              "url": "https://www.cummins.com/en-in/components/drivetrain-systems"
+            },
+            {
+              "name": "Tyco Electronics Connectivity",
+              "logo": "te.webp",
+              "url": "https://www.te.com/en/home.html"
+            },
+            {
+              "name": "AHK Indien",
+              "logo": "ahk_indien.png",
+              "url": "https://indien.ahk.de/"
+            },
+            {
+              "name": "Innovent Engineering",
+              "logo": "innovent_engg.png",
+              "url": "https://www.innoventengg.com/"
+            },
+            {
+              "name": "Sidhi Vinayaka Fab",
+              "logo": "sve.png",
+              "url": "https://sidhivinayakafab.com/"
+            },
+            {
+              "name": "Karnataka State Co-Operative Apex Bank ",
+              "logo": "apex.png",
+              "url": "https://karnatakaapex.bank.in/new/"
+            },
+            {
+              "name": "Devilog Systems (India)",
+              "logo": "dsi.png",
+              "url": "https://karnatakaapex.bank.in/new/"
+            },
+            {
+              "name": "Texport Industries",
+              "logo": "texport.png",
+              "url": "http://www.texport.com/"
+            },
+            {
+              "name": "Pioneer Investcorp",
+              "logo": "pinc.png",
+              "url": "https://pinc.co.in/"
+            }
+            ]
+        }
       },
       "2014": {
         "images": [
@@ -1029,6 +2046,159 @@
           "Additional listed specification": [
             "Power-to-weight ratio: 0.105"
           ]
+        },
+        "sponsors":{
+          "executive" : [
+            {
+              "name": "Ansys",
+              "logo": "ansys.svg",
+              "url": "https://ansys.synopsys.com/en-in"
+            },
+            {
+              "name": "Continental",
+              "logo": "continental.webp",
+              "url": "https://www.continental.com/en/"
+            },
+            {
+              "name": "Bosch",
+              "logo": "bosch.webp",
+              "url": "https://www.bosch.com/"
+            }
+          ],
+          "platinum" : [
+            {
+              "name": "RV College of Engineering",
+              "logo": "rvce.svg",
+              "url": "https://rvce.edu.in"
+            },
+            {
+              "name": "Prabha Automotive Engineers",
+              "logo": "prabha.png",
+              "url": "https://www.prabhaengineers.com/"
+            },
+            {
+              "name": "Schunk",
+              "logo": "schunk.webp",
+              "url": "https://schunk.com/in/en"
+            }
+          ],
+            "gold" : [
+            {
+              "name": "ZF Group",
+              "logo": "zf.svg",
+              "url": "https://www.zf.com/mobile/en/homepage/homepage.html"
+            },
+            {
+              "name": "EFD Induction",
+              "logo": "efd.webp",
+              "url": "https://www.enrx.com/en/efd-induction"
+            },
+            {
+              "name": "Guhring",
+              "logo": "guhring.png",
+              "url": "https://www.guhring.com/"
+            },
+            {
+              "name": "Sansera Engineering",
+              "logo": "sansera.jpg",
+              "url": "https://sansera.in/"
+            },
+            {
+              "name": "Magod Laser",
+              "logo": "magodlaser.png",
+              "url": "https://www.magodlaser.in/"
+            },
+            {
+              "name": "Schaeffler",
+              "logo": "schaeffler.webp",
+              "url": "https://www.schaeffler.com/en/"
+            },
+            {
+              "name": "Yamazaki Mazak",
+              "logo": "mazak.webp",
+              "url": "https://www.makino.com/"
+            }
+            ],
+            "silver" : [
+            {
+              "name": "Cauvery Ford",
+              "logo": "cauvery_ford.jpg",
+              "url": "https://www.cauveryford.com/"
+            },
+            {
+              "name": "Komet Tools",
+              "logo": "komet.png",
+              "url": "https://cuttingtools.ceratizit.com/de/de.html"
+            },
+            {
+              "name": "Dynamatic Technologies",
+              "logo": "dynamatics.svg",
+              "url": "https://dynamatics.com/"
+            },
+            {
+              "name": "DMG Mori",
+              "logo": "dmgmori.svg",
+              "url": "https://in.dmgmori.com/"
+            },
+            {
+              "name": "Motul",
+              "logo": "motul.svg",
+              "url": "https://www.motul.com/en-IN"
+            },
+            {
+              "name": "Henkel",
+              "logo": "henkel.svg",
+              "url": "https://www.henkel.in/"
+            }
+            ],
+            "technical" : [
+            {
+              "name": "Stumpp Schuele & Somappa Springs",
+              "logo": "sss_springs.png",
+              "url": "https://www.ssssprings.com/"
+            },
+            {
+              "name": "Loctite",
+              "logo": "loctite.webp",
+              "url": "https://www.henkel.in/brands-and-businesses/loctite-657594"
+            },
+            {
+              "name": "Festo",
+              "logo": "festo.webp",
+              "url": "https://www.festo.com/in/en"
+            },
+            {
+              "name": "Dana Incorporated",
+              "logo": "dana.png",
+              "url": "https://www.dana.com/"
+            },
+            {
+              "name": "SolidWorks",
+              "logo": "solidworks.svg",
+              "url": "https://www.solidworks.com/"
+            },
+            {
+              "name": "Ricardo",
+              "logo": "ricardo.svg",
+              "url": "https://www.ricardo.com/"
+            },
+            {
+              "name": "Meritor",
+              "logo": "meritor.png",
+              "url": "https://www.cummins.com/en-in/components/drivetrain-systems"
+            },
+            {
+              "name": "Tyco Electronics Connectivity",
+              "logo": "te.webp",
+              "url": "https://www.te.com/en/home.html"
+            },
+            {
+              "name": "LPS Bossard",
+              "logo": "lpsbossard.svg",
+              "url": "https://www.bossard.com/in-en/about-us/bossard-india/"
+            }
+
+            ]
         }
       },
       "2015": {
@@ -1131,6 +2301,150 @@
             "Power distribution: MOSFET (75A)",
             "Wiring: 20, 18, and 10 AWG multi-strand wires"
           ]
+        },
+        "sponsors":{
+          "executive" : [
+            {
+              "name": "Ansys",
+              "logo": "ansys.svg",
+              "url": "https://ansys.synopsys.com/en-in"
+            },
+            {
+              "name": "EFD Induction",
+              "logo": "efd.webp",
+              "url": "https://www.enrx.com/en/efd-induction"
+            },
+            {
+              "name": "Continental",
+              "logo": "continental.webp",
+              "url": "https://www.continental.com/en/"
+            },
+            {
+              "name": "Schunk",
+              "logo": "schunk.webp",
+              "url": "https://schunk.com/in/en"
+            },
+            {
+              "name": "Schaeffler Gruppe",
+              "logo": "schaeffler.webp",
+              "url": "https://www.schaeffler.com/en/"
+            }
+          ],
+          "platinum" : [
+            {
+              "name": "Guhring",
+              "logo": "guhring.png",
+              "url": "https://www.guhring.com/"
+            },
+            {
+              "name": "bhumiputra architecture",
+              "logo": "bhumiputra.png",
+              "url": "https://www.bhumi-putra.com/"
+            },
+            {
+              "name": "Prabha Automotive Engineers",
+              "logo": "prabha.png",
+              "url": "https://www.prabhaengineers.com/"
+            },
+            {
+              "name": "Sansera Engineering",
+              "logo": "sansera.jpg",
+              "url": "https://sansera.in/"
+            }
+
+          ],
+            "gold" : [
+            {
+              "name": "Motul",
+              "logo": "motul.svg",
+              "url": "https://www.motul.com/en-IN"
+            },
+            {
+              "name": "ZF Group",
+              "logo": "zf.svg",
+              "url": "https://www.zf.com/mobile/en/homepage/homepage.html"
+            },
+            {
+              "name": "LPS Bossard",
+              "logo": "lpsbossard.svg",
+              "url": "https://www.bossard.com/in-en/about-us/bossard-india/"
+            },
+            {
+              "name": "TÜV Rheinland",
+              "logo": "tuv.webp",
+              "url": "https://tuv.com/in-en"
+            }
+            ],
+            "silver" : [
+            {
+              "name": "Mallar Group",
+              "logo": "mallar.webp",
+              "url": "https://mallargroup.com/"
+            },
+            {
+              "name": "Dana Incorporated",
+              "logo": "dana.png",
+              "url": "https://www.dana.com/"
+            },
+            {
+              "name": "Phoenix Contact India",
+              "logo": "phoenix_contact.webp",
+              "url": "https://www.phoenixcontact.com/en-in/"
+            },
+            {
+              "name": "Meritor",
+              "logo": "meritor.png",
+              "url": "https://www.cummins.com/en-in/components/drivetrain-systems"
+            },
+            {
+              "name": "Festo",
+              "logo": "festo.webp",
+              "url": "https://www.festo.com/in/en"
+            },
+            {
+              "name": "Henkel",
+              "logo": "henkel.svg",
+              "url": "https://www.henkel.in/"
+            }
+            ],
+            "technical" : [
+            {
+              "name": "Cauvery Ford",
+              "logo": "cauvery_ford.jpg",
+              "url": "https://www.cauveryford.com/"
+            },
+            {
+              "name": "Stumpp Schuele & Somappa Springs",
+              "logo": "sss_springs.png",
+              "url": "https://www.ssssprings.com/"
+            },
+            {
+              "name": "Dynamatic Technologies",
+              "logo": "dynamatics.svg",
+              "url": "https://dynamatics.com/"
+            },
+            {
+              "name": "Ricardo",
+              "logo": "ricardo.svg",
+              "url": "https://www.ricardo.com/"
+            },
+            {
+              "name": "Aerographics Paper",
+              "logo": "ap.jpg",
+              "url": "https://aerographicpapers.com/"
+            },
+            {
+              "name": "Magod Laser",
+              "logo": "magodlaser.png",
+              "url": "https://www.magodlaser.in/"
+            },
+            {
+              "name": "Oman Air",
+              "logo": "omanair.webp",
+              "url": "https://www.omanair.com/"
+            }
+
+            ]
         }
       },
       "2016": {
@@ -1235,6 +2549,205 @@
           "Electrical and electronics": [
             "MOTEC M 800 Reprogrammable ECU"
           ]
+        },
+        "sponsors":{
+          "executive" : [
+            {
+              "name": "Ansys",
+              "logo": "ansys.svg",
+              "url": "https://ansys.synopsys.com/en-in"
+            },
+            {
+              "name": "EFD Induction",
+              "logo": "efd.webp",
+              "url": "https://www.enrx.com/en/efd-induction"
+            },
+            {
+              "name": "Continental",
+              "logo": "continental.webp",
+              "url": "https://www.continental.com/en/"
+            },
+            {
+              "name": "Schunk",
+              "logo": "schunk.webp",
+              "url": "https://schunk.com/in/en"
+            },
+            {
+              "name": "Schaeffler Gruppe",
+              "logo": "schaeffler.webp",
+              "url": "https://www.schaeffler.com/en/"
+            }
+          ],
+          "platinum" : [
+            {
+              "name": "Guhring",
+              "logo": "guhring.png",
+              "url": "https://www.guhring.com/"
+            },
+            {
+              "name": "bhumiputra architecture",
+              "logo": "bhumiputra.png",
+              "url": "https://www.bhumi-putra.com/"
+            },
+            {
+              "name": "Prabha Automotive Engineers",
+              "logo": "prabha.png",
+              "url": "https://www.prabhaengineers.com/"
+            },
+            {
+              "name": "Sansera Engineering",
+              "logo": "sansera.jpg",
+              "url": "https://sansera.in/"
+            },
+            {
+              "name": "Ajax Fiori",
+              "logo": "ajaxfiori.webp",
+              "url": "https://www.ajax-engg.com/"
+            },
+            {
+              "name": "Mouser Electronics",
+              "logo": "mouser.svg",
+              "url": "https://www.mouser.in/?srsltid=AY6E962oJr6r9JvBi-TDaauzgk7Qaz-vnDhxBU2JKf3d7zdzzcy4z8NS"
+            }
+
+          ],
+            "gold" : [
+            {
+              "name": "Motul",
+              "logo": "motul.svg",
+              "url": "https://www.motul.com/en-IN"
+            },
+            {
+              "name": "ZF Group",
+              "logo": "zf.svg",
+              "url": "https://www.zf.com/mobile/en/homepage/homepage.html"
+            },
+            {
+              "name": "LPS Bossard",
+              "logo": "lpsbossard.svg",
+              "url": "https://www.bossard.com/in-en/about-us/bossard-india/"
+            },
+            {
+              "name": "TÜV Rheinland",
+              "logo": "tuv.webp",
+              "url": "https://tuv.com/in-en"
+            },
+            {
+              "name": "Objectify Technologies",
+              "logo": "objectify.png",
+              "url": "https://objectify.co.in/"
+            },
+            {
+              "name": "Alcoa Corporation",
+              "logo": "alcoa.webp",
+              "url": "https://www.alcoa.com/global/en/who-we-are"
+            }
+            ],
+            "silver" : [
+            {
+              "name": "Mallar Group",
+              "logo": "mallar.webp",
+              "url": "https://mallargroup.com/"
+            },
+            {
+              "name": "Dana Incorporated",
+              "logo": "dana.png",
+              "url": "https://www.dana.com/"
+            },
+            {
+              "name": "Phoenix Contact India",
+              "logo": "phoenix_contact.webp",
+              "url": "https://www.phoenixcontact.com/en-in/"
+            },
+            {
+              "name": "Meritor",
+              "logo": "meritor.png",
+              "url": "https://www.cummins.com/en-in/components/drivetrain-systems"
+            },
+            {
+              "name": "Festo",
+              "logo": "festo.webp",
+              "url": "https://www.festo.com/in/en"
+            },
+            {
+              "name": "Henkel",
+              "logo": "henkel.svg",
+              "url": "https://www.henkel.in/"
+            },
+            {
+              "name": "Felsomat",
+              "logo": "felsomat.png",
+              "url": "https://www.felsomat.com/"
+            },
+            {
+              "name": "Lore Software Solutions",
+              "logo": "loresoftware.webp",
+              "url": "http://loresoftwaresolutions.com/"
+            },
+            {
+              "name": "Udyogi Safety",
+              "logo": "udyogi.avif",
+              "url": "https://udyogisafety.com/"
+            },
+            {
+              "name": "Torino Soft Drinks",
+              "logo": "torino.jpg",
+              "url": "https://www.drinktorino.com/"
+            }
+            ],
+            "technical" : [
+            {
+              "name": "Cauvery Ford",
+              "logo": "cauvery_ford.jpg",
+              "url": "https://www.cauveryford.com/"
+            },
+            {
+              "name": "Stumpp Schuele & Somappa Springs",
+              "logo": "sss_springs.png",
+              "url": "https://www.ssssprings.com/"
+            },
+            {
+              "name": "Dynamatic Technologies",
+              "logo": "dynamatics.svg",
+              "url": "https://dynamatics.com/"
+            },
+            {
+              "name": "Ricardo",
+              "logo": "ricardo.svg",
+              "url": "https://www.ricardo.com/"
+            },
+            {
+              "name": "Aerographics Paper",
+              "logo": "ap.jpg",
+              "url": "https://aerographicpapers.com/"
+            },
+            {
+              "name": "Kummaya",
+              "logo": "kummaya.avif",
+              "url": "https://www.kummaya.com/"
+            },
+            {
+              "name": "Magod Laser",
+              "logo": "magodlaser.png",
+              "url": "https://www.magodlaser.in/"
+            },
+            {
+              "name": "Haas Automation",
+              "logo": "haas.svg",
+              "url": "https://haascnc.com/"
+            },
+            {
+              "name": "Tyco Electronics Connectivity",
+              "logo": "te.webp",
+              "url": "https://www.te.com/en/home.html"
+            },
+            {
+              "name": "Tripadam Logistics",
+              "logo": "tpd.png",
+              "url": "https://www.tripadamlogistics.com/"
+            }
+
+            ]
         }
       },
       "2017": {
@@ -1394,6 +2907,305 @@
             "MOTEC M 800 Reprogrammable ECU",
             "custom made light interactive dash"
           ]
+        },
+        "sponsors":{
+          "executive" : [
+            {
+              "name": "Ansys",
+              "logo": "ansys.svg",
+              "url": "https://ansys.synopsys.com/en-in"
+            },
+            {
+              "name": "EFD Induction",
+              "logo": "efd.webp",
+              "url": "https://www.enrx.com/en/efd-induction"
+            },
+            {
+              "name": "Durr Group",
+              "logo": "durr.webp",
+              "url": "https://www.durr.com/"
+            },
+            {
+              "name": "Continental",
+              "logo": "continental.webp",
+              "url": "https://www.continental.com/en/"
+            },
+            {
+              "name": "Schunk",
+              "logo": "schunk.webp",
+              "url": "https://schunk.com/in/en"
+            },
+            {
+              "name": "Schaeffler Gruppe",
+              "logo": "schaeffler.webp",
+              "url": "https://www.schaeffler.com/en/"
+            }
+          ],
+          "platinum" : [
+            {
+              "name": "Guhring",
+              "logo": "guhring.png",
+              "url": "https://www.guhring.com/"
+            },
+            {
+              "name": "bhumiputra architecture",
+              "logo": "bhumiputra.png",
+              "url": "https://www.bhumi-putra.com/"
+            },
+            {
+              "name": "Prabha Automotive Engineers",
+              "logo": "prabha.png",
+              "url": "https://www.prabhaengineers.com/"
+            },
+            {
+              "name": "Sansera Engineering",
+              "logo": "sansera.jpg",
+              "url": "https://sansera.in/"
+            },
+            {
+              "name": "Ajax Fiori",
+              "logo": "ajaxfiori.webp",
+              "url": "https://www.ajax-engg.com/"
+            },
+            {
+              "name": "Mouser Electronics",
+              "logo": "mouser.svg",
+              "url": "https://www.mouser.in/?srsltid=AY6E962oJr6r9JvBi-TDaauzgk7Qaz-vnDhxBU2JKf3d7zdzzcy4z8NS"
+            },
+            {
+              "name": "Solvay",
+              "logo": "solvay.webp",
+              "url": "https://www.solvay.com/en/"
+            }
+
+          ],
+            "gold" : [
+            {
+              "name": "Motul",
+              "logo": "motul.svg",
+              "url": "https://www.motul.com/en-IN"
+            },
+            {
+              "name": "ZF Group",
+              "logo": "zf.svg",
+              "url": "https://www.zf.com/mobile/en/homepage/homepage.html"
+            },
+            {
+              "name": "LPS Bossard",
+              "logo": "lpsbossard.svg",
+              "url": "https://www.bossard.com/in-en/about-us/bossard-india/"
+            },
+            {
+              "name": "TÜV Rheinland",
+              "logo": "tuv.webp",
+              "url": "https://tuv.com/in-en"
+            },
+            {
+              "name": "Objectify Technologies",
+              "logo": "objectify.png",
+              "url": "https://objectify.co.in/"
+            },
+            {
+              "name": "Alcoa Corporation",
+              "logo": "alcoa.webp",
+              "url": "https://www.alcoa.com/global/en/who-we-are"
+            },
+            {
+              "name": "Ace Designers",
+              "logo": "acedesigners.jpg",
+              "url": "https://www.acemicromatic.net/"
+            }
+            ],
+            "silver" : [
+            {
+              "name": "Mallar Group",
+              "logo": "mallar.webp",
+              "url": "https://mallargroup.com/"
+            },
+            {
+              "name": "Dana Incorporated",
+              "logo": "dana.png",
+              "url": "https://www.dana.com/"
+            },
+            {
+              "name": "Phoenix Contact India",
+              "logo": "phoenix_contact.webp",
+              "url": "https://www.phoenixcontact.com/en-in/"
+            },
+            {
+              "name": "Meritor",
+              "logo": "meritor.png",
+              "url": "https://www.cummins.com/en-in/components/drivetrain-systems"
+            },
+            {
+              "name": "Festo",
+              "logo": "festo.webp",
+              "url": "https://www.festo.com/in/en"
+            },
+            {
+              "name": "Henkel",
+              "logo": "henkel.svg",
+              "url": "https://www.henkel.in/"
+            },
+            {
+              "name": "Felsomat",
+              "logo": "felsomat.png",
+              "url": "https://www.felsomat.com/"
+            },
+            {
+              "name": "Lore Software Solutions",
+              "logo": "loresoftware.webp",
+              "url": "http://loresoftwaresolutions.com/"
+            },
+            {
+              "name": "Udyogi Safety",
+              "logo": "udyogi.avif",
+              "url": "https://udyogisafety.com/"
+            },
+            {
+              "name": "Torino Soft Drinks",
+              "logo": "torino.jpg",
+              "url": "https://www.drinktorino.com/"
+            },
+            {
+              "name": "Entuple Technologies",
+              "logo": "entuple.png",
+              "url": "https://www.entuple.com/"
+            }
+            ],
+            "technical" : [
+            {
+              "name": "Cauvery Ford",
+              "logo": "cauvery_ford.jpg",
+              "url": "https://www.cauveryford.com/"
+            },
+            {
+              "name": "Stumpp Schuele & Somappa Springs",
+              "logo": "sss_springs.png",
+              "url": "https://www.ssssprings.com/"
+            },
+            {
+              "name": "Dynamatic Technologies",
+              "logo": "dynamatics.svg",
+              "url": "https://dynamatics.com/"
+            },
+            {
+              "name": "Ricardo",
+              "logo": "ricardo.svg",
+              "url": "https://www.ricardo.com/"
+            },
+            {
+              "name": "Aerographics Paper",
+              "logo": "ap.jpg",
+              "url": "https://aerographicpapers.com/"
+            },
+            {
+              "name": "Kummaya",
+              "logo": "kummaya.avif",
+              "url": "https://www.kummaya.com/"
+            },
+            {
+              "name": "Magod Laser",
+              "logo": "magodlaser.png",
+              "url": "https://www.magodlaser.in/"
+            },
+            {
+              "name": "Haas Automation",
+              "logo": "haas.svg",
+              "url": "https://haascnc.com/"
+            },
+            {
+              "name": "Tyco Electronics Connectivity",
+              "logo": "te.webp",
+              "url": "https://www.te.com/en/home.html"
+            },
+            {
+              "name": "Tripadam Logistics",
+              "logo": "tpd.png",
+              "url": "https://www.tripadamlogistics.com/"
+            },
+            {
+              "name": "Wrapcraft",
+              "logo": "wrapcraft.png",
+              "url": "https://www.wrapcraft.in/"
+            },
+            {
+              "name": "Stahlwille",
+              "logo": "stahlwille.png",
+              "url": "https://stahlwille.com/en_gb"
+            },
+            {
+              "name": "Jindal Aluminium",
+              "logo": "jindal.png",
+              "url": "https://jindalaluminium.com/"
+            },
+            {
+              "name": "Hiflex Technologies",
+              "logo": "hiflex.avif",
+              "url": "https://www.hi-flex.in/"
+            },
+            {
+              "name": "Eigen Engineering",
+              "logo": "eigen_engg.png",
+              "url": "https://www.eigenengineering.com/"
+            },
+            {
+              "name": "Sidhi Vinayaka Fab",
+              "logo": "sve.png",
+              "url": "https://sidhivinayakafab.com/"
+            },
+            {
+              "name": "Srinu Engineering",
+              "logo": "sei.png",
+              "url": "https://srinuengg.in/"
+            },
+            {
+              "name": "Pragati Automation",
+              "logo": "pragati.svg",
+              "url": "https://www.pragati-automation.com/"
+            },
+            {
+              "name": "G.V Enterprises",
+              "logo": "gve.webp",
+              "url": "https://gventerprises.net/"
+            },
+            {
+              "name": "Manucho Machines",
+              "logo": "mmp.jpg",
+              "url": "https://www.manuchomachines.com/"
+            },
+            {
+              "name": "Middleby",
+              "logo": "middleby.svg",
+              "url": "https://www.middleby.com/"
+            },
+            {
+              "name": "Haas Automation",
+              "logo": "haas.svg",
+              "url": "https://haascnc.com/"
+            },
+            {
+              "name": "MANN+HUMMEL",
+              "logo": "mannhummel.svg",
+              "url": "https://www.mann-hummel.com/en.html"
+            },
+            {
+              "name": "Miranda Tools",
+              "logo": "miranda.svg",
+              "url": "https://dormerpramet.com/in/en/miranda-brand"
+            },
+            {
+              "name": "Suprajit",
+              "logo": "suprajit.png",
+              "url": "https://suprajit.com/"
+            },
+            {
+              "name": "Uniflex Hydraulics",
+              "logo": "uniflex_hydraulics.webp",
+              "url": "https://www.uniflex-hydraulics.com/"
+            }
+
+            ]
         }
       },
       "2018": {
@@ -1579,6 +3391,290 @@
             "MOTEC M 800 Reprogrammable ECU",
             "custom made light interactive dash"
           ]
+        },
+        "sponsors":{
+          "executive" : [
+            {
+              "name": "Ansys",
+              "logo": "ansys.svg",
+              "url": "https://ansys.synopsys.com/en-in"
+            },
+            {
+              "name": "Durr Group",
+              "logo": "durr.webp",
+              "url": "https://www.durr.com/"
+            },
+            {
+              "name": "Continental",
+              "logo": "continental.webp",
+              "url": "https://www.continental.com/en/"
+            },
+            {
+              "name": "Schunk",
+              "logo": "schunk.webp",
+              "url": "https://schunk.com/in/en"
+            },
+            {
+              "name": "Schaeffler Gruppe",
+              "logo": "schaeffler.webp",
+              "url": "https://www.schaeffler.com/en/"
+            },
+            {
+              "name": "Vector Informatik",
+              "logo": "vector.svg",
+              "url": "https://www.vector.com/en/"
+            }
+          ],
+          "platinum" : [
+            {
+              "name": "bhumiputra architecture",
+              "logo": "bhumiputra.png",
+              "url": "https://www.bhumi-putra.com/"
+            },
+            {
+              "name": "Prabha Automotive Engineers",
+              "logo": "prabha.png",
+              "url": "https://www.prabhaengineers.com/"
+            },
+            {
+              "name": "Sansera Engineering",
+              "logo": "sansera.jpg",
+              "url": "https://sansera.in/"
+            },
+            {
+              "name": "Ajax Fiori",
+              "logo": "ajaxfiori.webp",
+              "url": "https://www.ajax-engg.com/"
+            },
+            {
+              "name": "Mouser Electronics",
+              "logo": "mouser.svg",
+              "url": "https://www.mouser.in/?srsltid=AY6E962oJr6r9JvBi-TDaauzgk7Qaz-vnDhxBU2JKf3d7zdzzcy4z8NS"
+            },
+            {
+              "name": "Solvay",
+              "logo": "solvay.webp",
+              "url": "https://www.solvay.com/en/"
+            }
+
+          ],
+            "gold" : [
+            {
+              "name": "ZF Group",
+              "logo": "zf.svg",
+              "url": "https://www.zf.com/mobile/en/homepage/homepage.html"
+            },
+            {
+              "name": "LPS Bossard",
+              "logo": "lpsbossard.svg",
+              "url": "https://www.bossard.com/in-en/about-us/bossard-india/"
+            },
+            {
+              "name": "AUMA Riester",
+              "logo": "auma.png",
+              "url": "https://www.auma.com/en_001"
+            },
+            {
+              "name": "Agni Motors",
+              "logo": "agnimotors.png",
+              "url": "https://www.agnimotors.in/"
+            }
+            ],
+            "silver" : [
+            {
+              "name": "Mallar Group",
+              "logo": "mallar.webp",
+              "url": "https://mallargroup.com/"
+            },
+            {
+              "name": "Dana Incorporated",
+              "logo": "dana.png",
+              "url": "https://www.dana.com/"
+            },
+            {
+              "name": "Molex",
+              "logo": "molex.webp",
+              "url": "https://www.molex.com/en-us/home"
+            },
+            {
+              "name": "ABB",
+              "logo": "abb.webp",
+              "url": "https://www.abb.com/global/en"
+            },
+            {
+              "name": "Fie Tech",
+              "logo": "fietech.jpg",
+              "url": "https://www.festo.com/in/en"
+            },
+            {
+              "name": "Festo",
+              "logo": "festo.webp",
+              "url": "https://www.festo.com/in/en"
+            },
+            {
+              "name": "Henkel",
+              "logo": "henkel.svg",
+              "url": "https://www.henkel.in/"
+            },
+            {
+              "name": "Felsomat",
+              "logo": "felsomat.png",
+              "url": "https://www.felsomat.com/"
+            },
+            {
+              "name": "Lore Software Solutions",
+              "logo": "loresoftware.webp",
+              "url": "http://loresoftwaresolutions.com/"
+            },
+            {
+              "name": "Udyogi Safety",
+              "logo": "udyogi.avif",
+              "url": "https://udyogisafety.com/"
+            },
+            {
+              "name": "Torino Soft Drinks",
+              "logo": "torino.jpg",
+              "url": "https://www.drinktorino.com/"
+            },
+            {
+              "name": "Entuple Technologies",
+              "logo": "entuple.png",
+              "url": "https://www.entuple.com/"
+            }
+            ],
+            "technical" : [
+            {
+              "name": "Cauvery Ford",
+              "logo": "cauvery_ford.jpg",
+              "url": "https://www.cauveryford.com/"
+            },
+            {
+              "name": "Stumpp Schuele & Somappa Springs",
+              "logo": "sss_springs.png",
+              "url": "https://www.ssssprings.com/"
+            },
+            {
+              "name": "Dynamatic Technologies",
+              "logo": "dynamatics.svg",
+              "url": "https://dynamatics.com/"
+            },
+            {
+              "name": "Ricardo",
+              "logo": "ricardo.svg",
+              "url": "https://www.ricardo.com/"
+            },
+            {
+              "name": "Aerographics Paper",
+              "logo": "ap.jpg",
+              "url": "https://aerographicpapers.com/"
+            },
+            {
+              "name": "Kummaya",
+              "logo": "kummaya.avif",
+              "url": "https://www.kummaya.com/"
+            },
+            {
+              "name": "Magod Laser",
+              "logo": "magodlaser.png",
+              "url": "https://www.magodlaser.in/"
+            },
+            {
+              "name": "Haas Automation",
+              "logo": "haas.svg",
+              "url": "https://haascnc.com/"
+            },
+            {
+              "name": "Tyco Electronics Connectivity",
+              "logo": "te.webp",
+              "url": "https://www.te.com/en/home.html"
+            },
+            {
+              "name": "Tripadam Logistics",
+              "logo": "tpd.png",
+              "url": "https://www.tripadamlogistics.com/"
+            },
+            {
+              "name": "Wrapcraft",
+              "logo": "wrapcraft.png",
+              "url": "https://www.wrapcraft.in/"
+            },
+            {
+              "name": "Stahlwille",
+              "logo": "stahlwille.png",
+              "url": "https://stahlwille.com/en_gb"
+            },
+            {
+              "name": "Jindal Aluminium",
+              "logo": "jindal.png",
+              "url": "https://jindalaluminium.com/"
+            },
+            {
+              "name": "Hiflex Technologies",
+              "logo": "hiflex.avif",
+              "url": "https://www.hi-flex.in/"
+            },
+            {
+              "name": "Eigen Engineering",
+              "logo": "eigen_engg.png",
+              "url": "https://www.eigenengineering.com/"
+            },
+            {
+              "name": "Sidhi Vinayaka Fab",
+              "logo": "sve.png",
+              "url": "https://sidhivinayakafab.com/"
+            },
+            {
+              "name": "Srinu Engineering",
+              "logo": "sei.png",
+              "url": "https://srinuengg.in/"
+            },
+            {
+              "name": "Pragati Automation",
+              "logo": "pragati.svg",
+              "url": "https://www.pragati-automation.com/"
+            },
+            {
+              "name": "G.V Enterprises",
+              "logo": "gve.webp",
+              "url": "https://gventerprises.net/"
+            },
+            {
+              "name": "Manucho Machines",
+              "logo": "mmp.jpg",
+              "url": "https://www.manuchomachines.com/"
+            },
+            {
+              "name": "Middleby",
+              "logo": "middleby.svg",
+              "url": "https://www.middleby.com/"
+            },
+            {
+              "name": "Haas Automation",
+              "logo": "haas.svg",
+              "url": "https://haascnc.com/"
+            },
+            {
+              "name": "MANN+HUMMEL",
+              "logo": "mannhummel.svg",
+              "url": "https://www.mann-hummel.com/en.html"
+            },
+            {
+              "name": "Miranda Tools",
+              "logo": "miranda.svg",
+              "url": "https://dormerpramet.com/in/en/miranda-brand"
+            },
+            {
+              "name": "Suprajit",
+              "logo": "suprajit.png",
+              "url": "https://suprajit.com/"
+            },
+            {
+              "name": "Uniflex Hydraulics",
+              "logo": "uniflex_hydraulics.webp",
+              "url": "https://www.uniflex-hydraulics.com/"
+            }
+
+            ]
         }
       },
       "2019": {
@@ -1831,12 +3927,6 @@
                 "description": "SKF develops bearings, seals, lubrication systems, and related services for automotive and industrial applications, helping improve equipment reliability and efficiency."
               },
               {
-                "name": "Analog Devices",
-                "logo": "analogdevices.svg",
-                "url": "https://www.analog.com/en/index.html",
-                "description": "Analog Devices builds high-performance analog, mixed-signal, and digital signal-processing technologies that connect the physical and digital worlds."
-              },
-              {
                 "name": "Sansera Engineering",
                 "logo": "sansera.jpg",
                 "url": "https://sansera.in/",
@@ -1895,12 +3985,6 @@
                 "logo": "speedworks.png",
                 "url": "https://www.speedworks.cc/",
                 "description": "Speedworks is a Bengaluru-based automotive performance and tuning business serving drivers and enthusiasts."
-              },
-              {
-                "name": "Progressive Engineers",
-                "logo": "progressive-engineers.png",
-                "url": "https://www.progressiveengineers.co.in/",
-                "description": "Progressive Engineers provides engineering products and solutions for industrial automation, machinery, and electronic applications."
               }
             ],
 
@@ -1928,12 +4012,6 @@
                 "logo": "bmcairfilter.png",
                 "url": "https://www.bmcairfilters.com/en",
                 "description": "BMC develops air filtration products for cars, motorcycles, and motorsport, including high-performance air filters and intake systems."
-              },
-              {
-                "name": "Bender",
-                "logo": "bender.svg",
-                "url": "https://www.bender-in.com/",
-                "description": "Bender develops electrical safety products, including insulation monitoring and ground-fault detection systems for industrial and mobile power applications."
               },
               {
                 "name": "Elcoats",
@@ -2022,7 +4100,7 @@
               {
                 "name": "SVE",
                 "logo": "sve.png",
-                "url": "#",
+                "url": "https://sidhivinayakafab.com/",
                 "description": "SVE is one of Ashwa Racing’s technical partners, supporting the student team as it designs, builds, and develops its race car."
               },
               {
@@ -2837,24 +4915,6 @@
               "description": "UNIFLEX manufactures hose and tube assemblies, fuel-injection pipes, fittings, adapters, and precision components for automotive, marine, and industrial applications."
             },
             {
-              "name": "Royal Brothers",
-              "logo": "royalbrothers.svg",
-              "url": "https://www.royalbrothers.com/bangalore/bike-rentals",
-              "description": "Royal Brothers connects riders with two-wheeler rentals, making motorcycles and scooters available for local trips and longer journeys."
-            },
-            {
-              "name": "Barrel Exhaust",
-              "logo": "barrelexhaust.webp",
-              "url": "https://www.barrelexhaust.com/",
-              "description": "Barrel Exhaust builds and supplies exhaust systems and components for automotive and motorsport applications."
-            },
-            {
-              "name": "BMC Air Filter",
-              "logo": "bmcairfilter.png",
-              "url": "https://www.bmcairfilters.com/en",
-              "description": "BMC develops air filtration products for cars, motorcycles, and motorsport, including high-performance air filters and intake systems."
-            },
-            {
               "name": "Bender",
               "logo": "bender.svg",
               "url": "https://www.bender-in.com/",
@@ -2871,12 +4931,6 @@
               "logo": "mercedes.png",
               "url": "https://www.akshayamotors.mercedes-benz.co.in/passengercars/about-us.html",
               "description": "Mercedes-Benz develops passenger vehicles and mobility technologies, bringing a long engineering legacy in vehicle design, safety, and performance."
-            },
-            {
-              "name": "Endless Customs",
-              "logo": "endlesscustoms.png",
-              "url": "https://www.instagram.com/endlesscustomsblr/?hl=en",
-              "description": "Endless Customs is a Bengaluru automotive customization workshop working with vehicle styling and bespoke modifications."
             },
             {
               "name": "Ansys",
@@ -2927,12 +4981,6 @@
               "description": "PCBWay supports electronics prototyping and production with printed circuit board fabrication, assembly, and related manufacturing services."
             },
             {
-              "name": "Powerhaus",
-              "logo": "powerhaus.jpg",
-              "url": "https://www.powerhaus.in/MainPageFiles/index.htm",
-              "description": "PowerHaus Automotive India distributes performance automotive parts and accessories, connecting specialist brands with workshops, dealers, and retailers."
-            },
-            {
               "name": "PC Process",
               "logo": "pcprocess.png",
               "url": "https://www.pcprocess.in/",
@@ -2953,7 +5001,7 @@
             {
               "name": "SVE",
               "logo": "sve.png",
-              "url": "#",
+              "url": "https://sidhivinayakafab.com/",
               "description": "SVE is one of Ashwa Racing’s technical partners, supporting the student team as it designs, builds, and develops its race car."
             },
             {
