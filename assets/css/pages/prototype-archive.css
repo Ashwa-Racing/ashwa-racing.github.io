@@ -93,17 +93,21 @@
 .prototype-sponsors > h4 { margin:0 0 8px; color:var(--red); font:700 .6rem/1 var(--display); letter-spacing:.16em; text-transform:uppercase; }
 .prototype-sponsors-empty { margin:0; color:var(--text-muted); font-size:.7rem; }
 .prototype-sponsor-premium,.prototype-sponsor-standard { display:flex; flex-direction:column; }
-.prototype-sponsor-premium { padding-block:5px 10px; }
-.prototype-sponsor-standard > .prototype-sponsor-tier { padding-block:9px; border-top:1px solid #e2e5ea; }
+.prototype-sponsor-premium { row-gap:14px; padding-block:5px 10px; }
+.prototype-sponsor-standard > .prototype-sponsor-tier { padding-block:10px; border-top:1px solid #e2e5ea; }
 .prototype-sponsors .prototype-sponsor-tier { width:100%; padding-inline:0; }
-.prototype-sponsors .footer-sponsor-tier > .prototype-sponsor-tier-list { grid-template-columns:repeat(4,minmax(0,1fr)); column-gap:8px; row-gap:7px; }
-.prototype-sponsors .footer-sponsor-tier--gold > .prototype-sponsor-tier-list,
-.prototype-sponsors .footer-sponsor-tier--silver > .prototype-sponsor-tier-list { grid-template-columns:repeat(3,minmax(0,1fr)); column-gap:8px; }
-.prototype-sponsors .footer-sponsor-partner { padding:3px 2px; }
-.prototype-sponsors .footer-sponsor-partner a,
-.prototype-sponsors .footer-sponsor-partner > span { min-height:42px; }
-.prototype-sponsors .footer-sponsor-partner img { mix-blend-mode:multiply; }
-.prototype-sponsors .footer-sponsor-partner-grid { grid-template-columns:repeat(5,minmax(0,1fr)); grid-template-rows:none; grid-auto-flow:row; gap:6px 4px; }
+.prototype-sponsors .footer-sponsor-tier > .prototype-sponsor-tier-list,
+.prototype-sponsors .footer-sponsor-tier > .footer-sponsor-partner-grid { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; column-gap:18px; row-gap:12px; }
+.prototype-sponsors .footer-sponsor-tier--technical > .footer-sponsor-partner-grid { column-gap:14px; row-gap:10px; }
+.prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner { flex:0 1 var(--partner-w); width:min(100%, var(--partner-w)); max-width:100%; min-height:0; padding:0; }
+.prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner--executive { --partner-w:clamp(128px, 17vw, 200px); --partner-h:74px; }
+.prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner--platinum { --partner-w:clamp(100px, 11vw, 144px); --partner-h:48px; }
+.prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner--gold { --partner-w:clamp(110px, 12vw, 150px); --partner-h:52px; }
+.prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner--silver { --partner-w:clamp(98px, 10.5vw, 130px); --partner-h:46px; }
+.prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner--technical { --partner-w:clamp(66px, 7vw, 80px); --partner-h:30px; }
+.prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner a,
+.prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner > span { display:flex; align-items:center; justify-content:center; width:100%; min-height:var(--partner-h); }
+.prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner img { display:block; width:100%; height:var(--partner-h); max-width:100%; max-height:var(--partner-h); object-fit:contain; mix-blend-mode:multiply; }
 
 @media(max-width:760px) {
   .garage-heading-inner { align-items:start; flex-direction:column; gap:15px; }
@@ -119,12 +123,13 @@
   .prototype-grid,.prototype-grid.has-single-project { grid-template-columns:minmax(0,1fr); gap:14px; }
   .prototype-card-image { height:clamp(220px,66vw,390px); }
   .prototype-sponsors { padding:12px 9px; }
-  .prototype-sponsors .footer-sponsor-tier > .prototype-sponsor-tier-list { grid-template-columns:repeat(2,minmax(0,1fr)); }
-  .prototype-sponsors .footer-sponsor-tier--platinum > .prototype-sponsor-tier-list { grid-template-columns:repeat(3,minmax(0,1fr)); }
-  .prototype-sponsors .footer-sponsor-tier--gold > .prototype-sponsor-tier-list,
-  .prototype-sponsors .footer-sponsor-tier--silver > .prototype-sponsor-tier-list { grid-template-columns:repeat(3,minmax(0,1fr)); }
-  .prototype-sponsors .footer-sponsor-partner-grid { display:flex; flex-wrap:wrap; justify-content:center; gap:10px 8px; }
-  .prototype-sponsors .footer-sponsor-partner-grid > .footer-sponsor-partner { flex:0 0 calc((100% - 24px) / 4); max-width:calc((100% - 24px) / 4); }
+  .prototype-sponsors .footer-sponsor-tier > .prototype-sponsor-tier-list,
+  .prototype-sponsors .footer-sponsor-tier > .footer-sponsor-partner-grid { column-gap:12px; row-gap:10px; }
+  .prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner--executive { --partner-w:150px; --partner-h:56px; }
+  .prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner--platinum { --partner-w:104px; --partner-h:40px; }
+  .prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner--gold { --partner-w:88px; --partner-h:34px; }
+  .prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner--silver { --partner-w:72px; --partner-h:28px; }
+  .prototype-sponsors .footer-sponsor-tier .footer-sponsor-partner--technical { --partner-w:60px; --partner-h:22px; }
 }
 @media(max-width:480px) {
   .garage-heading { padding:32px 0 24px; }
