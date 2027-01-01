@@ -89,12 +89,6 @@
       "logo": "delhivery.svg",
       "url": "https://www.delhivery.com",
       "description": "Delhivery provides technology-enabled logistics and supply-chain services, connecting businesses with customers across India."
-    },
-    {
-      "name": "Aruani Grid",
-      "logo": "aruanigrid.png",
-      "url": "https://aruanigrid.com/",
-      "description": "Aruani Grid is a Bengaluru motorsports venue for go-karting, track days, and driver development."
     }
   ],
 
@@ -249,8 +243,8 @@
     {
       "name": "SVE",
       "logo": "sve.png",
-      "url": "#",
-      "description": "SVE is one of Ashwa Racing’s technical partners, supporting the student team as it designs, builds, and develops its race car."
+      "url": "https://sidhivinayakafab.com/",
+      "description": "Sidhivinayakafab, established in 1995, specializes in custom fabrication and packaged systems, catering to diverse industrial needs."
     },
     {
       "name": "ND",
